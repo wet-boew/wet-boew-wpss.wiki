@@ -8,16 +8,16 @@ Go to **Start > Programs > WPSS_Tool > Uninstall**.
 
 **To remove the Perl installation:**
 
-# Go to **Start > Settings > Control Panel**.
-# Click **Add or Remove Programs**.
-# Locate the Strawberry Perl or ActivePerl installation and click **Remove**.
+1. Go to **Start > Settings > Control Panel**.
+2. Click **Add or Remove Programs**.
+3. Locate the Strawberry Perl or ActivePerl installation and click **Remove**.
 
 ###Uninstalling Python
 
 **To remove the Python installation:**
-# Go to **Start > Settings > Control Panel**.
-# Click **Add or Remove Programs**.
-# Locate the Python installation and click **Remove**.
+1. Go to **Start > Settings > Control Panel**.
+2. Click **Add or Remove Programs**.
+3. Locate the Python installation and click **Remove**.
 
 **See Also:**
 * [Read me](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-4.01-ReadMe)
