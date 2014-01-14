@@ -15,6 +15,7 @@ Go to **Start > Programs > WPSS_Tool > Uninstall**.
 ###Uninstalling Python
 
 **To remove the Python installation:**
+
 1. Go to **Start > Settings > Control Panel**.
 2. Click **Add or Remove Programs**.
 3. Locate the Python installation and click **Remove**.
