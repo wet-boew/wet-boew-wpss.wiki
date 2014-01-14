@@ -22,5 +22,5 @@ Go to **Start > Programs > WPSS_Tool > Uninstall**.
 
 **See Also:**
 * [Read me](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-4.01-ReadMe)
-* [System Requirements/Install Instructions](https://github.com/wet-boew/wet-boew-wpss/wiki/System-Requirements-Install-Instructions-4.01)
+* [System Requirements/Install Instructions](https://github.com/wet-boew/wet-boew-wpss/wiki/System-Requirements-Install-Instructions)
 * [WPSS Validation Tools Page](https://github.com/wet-boew/wet-boew-wpss/wiki/PWGSC-WPSS-Validation-Tools)
