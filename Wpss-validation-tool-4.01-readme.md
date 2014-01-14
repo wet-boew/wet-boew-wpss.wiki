@@ -22,4 +22,4 @@ Version 4.0.1 contains the following updates and additions
 **See Also:**
 * [System Requirements/Install Instructions](https://github.com/wet-boew/wet-boew-wpss/wiki/System-Requirements-Install-Instructions)
 * [Uninstall Instructions](https://github.com/wet-boew/wet-boew-wpss/wiki/Uninstall-Instructions)
-* [WPSS Validation Tools Page](https://github.com/wet-boew/wet-boew-wpss/wiki/PWGSC-WPSS-Validation-Tools)
+* [WPSS Validation Tools Page](https://github.com/wet-boew/wet-boew-wpss/wiki)
