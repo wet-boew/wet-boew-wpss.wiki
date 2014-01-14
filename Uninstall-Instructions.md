@@ -21,6 +21,6 @@ Go to **Start > Programs > WPSS_Tool > Uninstall**.
 3. Locate the Python installation and click **Remove**.
 
 **See Also:**
-* [Read me](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-4.01-ReadMe)
+* [Read me](https://github.com/wet-boew/wet-boew-wpss/wiki/Wpss-validation-tool-4.01-readme)
 * [System Requirements/Install Instructions](https://github.com/wet-boew/wet-boew-wpss/wiki/System-Requirements-Install-Instructions)
-* [WPSS Validation Tools Page](https://github.com/wet-boew/wet-boew-wpss/wiki/PWGSC-WPSS-Validation-Tools)
+* [WPSS Validation Tools Page](https://github.com/wet-boew/wet-boew-wpss/wiki)
