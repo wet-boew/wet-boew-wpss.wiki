@@ -37,5 +37,5 @@ The default installation folder for the WPSS Validation Tool is C:\Program Files
 
 **See Also:**
 * [Read me](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-4.01-ReadMe)
-* Uninstall Instructions
+* [Uninstall Instructions](https://github.com/wet-boew/wet-boew-wpss/wiki/Uninstall-Instructions)
 * [WPSS Validation Tools Page](https://github.com/wet-boew/wet-boew-wpss/wiki/PWGSC-WPSS-Validation-Tools)
