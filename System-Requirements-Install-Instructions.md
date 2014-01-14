@@ -22,12 +22,12 @@ Before installing the WPSS Tool, remove any existing .pl file type associations.
 
 **To remove the .pl file association:**
 
-# Go to **Start > Settings > Control Panel**.
-# Click **Folder Options**.
-# Click the **File Types** tab.
-# In the **Registered file types list**, locate and click the **.pl** entry.
-# Click **Delete**.
-# Click **OK**.
+1. Go to **Start > Settings > Control Panel**.
+2. Click **Folder Options**.
+3. Click the **File Types** tab.
+4. In the **Registered file types list**, locate and click the **.pl** entry.
+5. Click **Delete**.
+6. Click **OK**.
 
 ## Installing the WPSS Tool
 
