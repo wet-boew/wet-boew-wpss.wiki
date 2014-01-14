@@ -12,7 +12,7 @@ To download the too and guides go to [WET-WPSS Repository](https://github.com/we
 
 ## Before You Begin
 Before downloading and using the WPSS Validations tools, review the following:
-* Readme
+* [Read Me](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-4.01-ReadMe)
 * System Requirements/Install Instructions
 
 ## Documentation
