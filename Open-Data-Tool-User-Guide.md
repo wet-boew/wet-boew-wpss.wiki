@@ -4,8 +4,11 @@ December 20, 2013
 ## Contents
 
 [Introduction](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#introduction)
+
 [Tool Limitations](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#tool-limitations)
+
 [Installation] (https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#installation)
+
 System Requirements
 Remove Existing .pl File Associations
 Installing the WPSS Open Data Tool
@@ -81,11 +84,11 @@ Before installing the WPSS Open Data Tool, remove any existing .pl file type ass
 
 ### Installing the WPSS Open Data Tool
 
-To install the WPSS Open Data Tool, double-click the WPSS_Install.exe file and follow the instructions on the screen.
+To install the WPSS Open Data Tool, double-click the **WPSS_Install.exe** file and follow the instructions on the screen.
 
 ![WPSS Validation Tool Install Icon](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/install_icon.png)
  
-The default installation folder for the WPSS Validation Tool is C:\Program Files\WPSS_Tool.
+The default installation folder for the WPSS Validation Tool is **C:\Program Files\WPSS_Tool**.
 
 ## Uninstall
 
@@ -112,3 +115,109 @@ Go to **Start > Programs > WPSS_Tool > Uninstall**.
 1. Go to **Start > Settings > Control Panel**.
 2. Click **Add or Remove Programs**.
 3. Locate the Python installation and click **Remove**.
+
+##Using the WPSS Open Data Tool
+
+**To start the PWGSC WPSS Open Data Tool:**
+
+1. Go to **Start > Programs > WPSS_Tool**.
+2. Click the **Open_Data_Tool** icon.
+
+Alternatively, using Windows Explorer, navigate to the **C:\Program Files\WPSS_Tool** folder and double click the **open_data_tool.pl** file.
+
+The main window consists of two tabs:
+
+- **Open Data** is for entering the dictionary, data and resource file references for review.
+- **Configuration** is for configuring the WPSS Open Data Tool profile.
+
+### Open Data Tab
+To analyse the documents identified for the Open Data Registry, enter the URLs for the dictionary, data and resource files into the WPSS Open Data Tool. Use the **Open Data** tab to enter this information.
+
+![Open Data tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/OD_opendata_tab.png)
+ 
+### Configuration Tab
+The **Configuration ** tab enables you to select the option for the analysis. There is currently only one profile to select.
+
+![Configuration tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/OD_config_tab.png)
+ 
+##Profiles
+You can save the open data details in a configuration profile for sharing, or easy access if you want to use the WPSS Open Data Tool again.
+
+**To save the data profile:**
+
+1. Go to **File > Save Open Data Config**.
+2. Select a folder and file name for the configuration file.
+3. Click **OK**.
+
+To best manage the configuration files, it is suggested that you save the configuration files to the **C:\Program Files\WPSS_Tool\profiles** folder.
+
+You can load a previously saved site configuration. Loading a saved configuration file loads the **Open Data** tab fields. Once loaded, you can modify the information if required.
+
+**To open a saved profile:**
+
+1. Go to **File > Load Open Data Config**.
+2. Locate the folder and file.
+3. Click **OK**.
+
+## Results Window
+
+The **Results Window** includes three tabs containing the output of an individual analysis from the WPSS Open Data Tool. The output in each tab includes a header that lists information and the time and date when the analysis started.
+
+![Open Data results window](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/OD_results.png)
+ 
+**Crawled URLs** tab – Provides a list of the URLs the WPSS Open Data Tool analysed. It lists the referrer page to indicate how the crawler reached a particular page. Use this tab to monitor the WPSS Open Data Tool to ensure it is actively crawling and analysing the files.
+
+**Open Data** tab – Lists the documents that contain open data check violations.
+
+**Document List** tab – The Open Data Tool writes information to this tab after completing the site analysis. It contains the sorted list of documents found and reviewed.
+
+### Stopping the Analysis
+If you need to stop the analysis while it is running, in the Results Window, go to **Options > Stop Crawl**. This stops the WPSS Open Data Tool after processing the current document. The results include a note at the bottom of each output tab in the Results Window indicating that the analysis was aborted.
+
+### Reporting Passes and Fails
+The default behaviour of the analysis tools is to report only URLs that fail checks. You can view results for both passes and fails. To see both passes and fails, in the WPSS Open Data Tool window, go to Options > Report Fails and Passes. The URL for documents that pass checks are recorded in the results output.
+To see only failed pages, go to **Options > Report Fails Only**.
+
+### Saving Results
+To save the analysis results, in the Results Window, go to **File > Save As**. Select the file name and folder path in the file chooser dialog box. The results are stored in a number of files, one for each result tab. Each file name contains a suffix identifying the report type.
+
+For example, you save the results in the file od_results, the actual files are:
+
+- od_results_crawl.txt
+- od_results_od.txt
+- od_results_urls.txt
+
+It is suggested that you use the same name for the results as the data site profile name, and save the results in the **\WPSS_Tool** folder.
+
+##Command Line Interface
+The WPSS Open Data Tool is available from the GUI interface and from the command prompt.
+
+**To access the command line version:**
+
+1. Go to **Start > Programs > Accessories > Command Prompt**.
+2. Change to the **Program Files\WPSS_Tool** directory.
+3. Run the program **open_data_tool.pl** with the command:
+
+        open_data_tool.pl –cli –o <profile file>
+
+…where <profile file> is the path to the data file containing the information to be analysed.
+
+### Status and Progress
+As the command line WPSS Open Data Tool runs and analyses documents, the URLs of the documents appear in the console window. Use this to monitor the WPSS Open Data Tool to ensure it is actively crawling and analysing the data files.
+
+### Viewing Results
+The results are stored in a number of files, one for each result tab. Each file name contains a suffix identifying the report type. For example, you save the results in the file od_results, the actual files are:
+- od_results_crawl.txt
+- od_results_od.txt
+- od_results_urls.txt
+
+It is suggested that you use the same base name of the results as the data site profile name, and save the results in the **\WPSS_Tool** folder.
+
+### Language Switching
+You can toggle the language of the analysis results using a command line option.
+
+Option	Result
+-eng	Analysis results are provided in English.
+-fra	Analysis results are provided in French.
+
+If no language selection is made, the language is determined from the operating system.
