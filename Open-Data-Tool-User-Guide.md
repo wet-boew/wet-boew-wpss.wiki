@@ -216,8 +216,43 @@ It is suggested that you use the same base name of the results as the data site 
 ### Language Switching
 You can toggle the language of the analysis results using a command line option.
 
-Option	Result
--eng	Analysis results are provided in English.
--fra	Analysis results are provided in French.
+| Option | Result        |
+| ------ |:----------------------------------------:|
+| -eng   | Analysis results are provided in English |
+| -fra   | Analysis results are provided in French  | 
 
 If no language selection is made, the language is determined from the operating system.
+
+## Troubleshooting
+
+###Perl Command Line Interpreter Error
+The WPSS Open Data Tool uses a number of Perl modules. These modules may have errors that cause the program to fail. You may encounter the following message:
+
+![Perl error message](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/perl_error_message.png) 
+
+
+| | |
+|----------------|---------------|
+| **Message**      | Perl Command Line Interpreter has encountered a problem and needs to close. |
+| **Cause**        | An error in the supporting Perl modules.                                    |
+| **Correction**   | Restart the WPSS Open Data Tool; if the problem persists send an email to PlanificationWeb-WebPlanning@tpsgc-pwgsc.gc.ca. |
+
+### 500 Internal Server Error
+When analysing data, the WPSS Open Data Tool may report a “500 Internal server error”. This may be due to a limitation on the Web server and not the WPSS Open Data Tool. The problem may be due to the Web server not handling the “Range” setting in the HTTP GET operation. The WPSS Open Data Tool sets a size limit on GET operations to avoid getting extremely large documents.
+ 
+To avoid this error, you can change the WPSS Open Data Tool configuration file setting to not include the “Range” setting in a HTTP GET operation.
+
+Using a simple text file editor, such as WordPad:
+ 
+1. Open the file c:\Program Files\wpss_tool\conf\wpss_tool.config.
+2. Locate the following lines in the file:
+
+    #
+    # Max User Agent Size limits the size of files accepted in a GET
+    # request. A value of 0 means we can accept documents of any size.
+    # A value of 0 also removes the Range field from the HTTP header.
+    #
+    #User_Agent_Max_Size 0
+3. Remove the leading ‘#’ character from the #User_Agent_Max_Size 0.
+
+This functionality is not available through the user interface, only by directly editing the configuration file.
