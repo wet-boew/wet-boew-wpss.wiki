@@ -33,6 +33,8 @@ Before installing the WPSS Tool, remove any existing .pl file type associations.
 
 To install the WPSS Validation Tool, double-click the WPSS_Install.exe file and follow the instructions on the screen.
  
+![WPSS Validation Tool Install Icon](https://github.com/wet-boew/wet-boew-wpss/blob/master/screen_captures/install_icon.png)
+
 The default installation folder for the WPSS Validation Tool is C:\Program Files\WPSS_Tool.
 
 **See Also:**
