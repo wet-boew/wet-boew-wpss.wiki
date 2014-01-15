@@ -247,12 +247,13 @@ Using a simple text file editor, such as WordPad:
 1. Open the file c:\Program Files\wpss_tool\conf\wpss_tool.config.
 2. Locate the following lines in the file:
 
-    #
+    ```#
     # Max User Agent Size limits the size of files accepted in a GET
     # request. A value of 0 means we can accept documents of any size.
     # A value of 0 also removes the Range field from the HTTP header.
     #
     #User_Agent_Max_Size 0
+    ```
 3. Remove the leading ‘#’ character from the #User_Agent_Max_Size 0.
 
 This functionality is not available through the user interface, only by directly editing the configuration file.
