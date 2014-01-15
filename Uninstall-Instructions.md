@@ -3,6 +3,7 @@ To remove the WPSS Tool from a workstation, run the uninstall script.
 **To uninstall the WPSS Tool:**
 Go to **Start > Programs > WPSS_Tool > Uninstall**.
  
+![Uninstall path](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/OD_uninstall_path.png)
 
 ###Uninstalling Perl
 
