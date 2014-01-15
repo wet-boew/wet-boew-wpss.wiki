@@ -1,5 +1,5 @@
 The PWGSC WPSS Validation Tool provides web developers and quality assurance testers the ability to perform a number of web site and web page validation tasks at one time. The WPSS Validation Tool crawls a site to find all of the documents, then analyses each one with a number of validation tools. The analysis includes:
-* [HTML VAlidation](https://github.com/wet-boew/wet-boew-wpss/wiki#documentation-francais),
+* HTML validation,
 * CSS validation,
 * robots.txt validation,
 * link violation checking,
