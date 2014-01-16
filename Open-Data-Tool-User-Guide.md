@@ -101,6 +101,8 @@ If you do not have the Perl or Python, you will need to install them manually. Y
 - ActiveState Perl 5.14 [http://www.activestate.com/activeperl/downloads](http://www.activestate.com/activeperl/downloads)
 
 For the Perl and Python installs, accept the default settings during the installation process.
+
+[**To Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#contents)
  
 ### Remove Existing .pl File Associations
 
@@ -133,6 +135,8 @@ Go to **Start > Programs > WPSS_Tool > Uninstall**.
 
 ![Uninstall path](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/OD_uninstall_path.png)
  
+[**To Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#contents)
+
 ### Uninstalling Perl
 
 **To remove the Perl installation:**
@@ -163,6 +167,8 @@ The main window consists of two tabs:
 - **Open Data** is for entering the dictionary, data and resource file references for review.
 - **Configuration** is for configuring the WPSS Open Data Tool profile.
 
+[**To Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#contents)
+
 ### Open Data Tab
 To analyse the documents identified for the Open Data Registry, enter the URLs for the dictionary, data and resource files into the WPSS Open Data Tool. Use the **Open Data** tab to enter this information.
 
@@ -172,6 +178,8 @@ To analyse the documents identified for the Open Data Registry, enter the URLs f
 The **Configuration ** tab enables you to select the option for the analysis. There is currently only one profile to select.
 
 ![Configuration tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/OD_config_tab.png)
+
+[**To Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#contents)
  
 ##Profiles
 You can save the open data details in a configuration profile for sharing, or easy access if you want to use the WPSS Open Data Tool again.
@@ -204,6 +212,8 @@ The **Results Window** includes three tabs containing the output of an individua
 
 **Document List** tab – The Open Data Tool writes information to this tab after completing the site analysis. It contains the sorted list of documents found and reviewed.
 
+[**To Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#contents)
+
 ### Stopping the Analysis
 If you need to stop the analysis while it is running, in the Results Window, go to **Options > Stop Crawl**. This stops the WPSS Open Data Tool after processing the current document. The results include a note at the bottom of each output tab in the Results Window indicating that the analysis was aborted.
 
@@ -234,6 +244,8 @@ The WPSS Open Data Tool is available from the GUI interface and from the command
         open_data_tool.pl –cli –o <profile file>
 
 …where <profile file> is the path to the data file containing the information to be analysed.
+
+[**To Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#contents)
 
 ### Status and Progress
 As the command line WPSS Open Data Tool runs and analyses documents, the URLs of the documents appear in the console window. Use this to monitor the WPSS Open Data Tool to ensure it is actively crawling and analysing the data files.
@@ -269,6 +281,8 @@ The WPSS Open Data Tool uses a number of Perl modules. These modules may have er
 | **Message**      | Perl Command Line Interpreter has encountered a problem and needs to close. |
 | **Cause**        | An error in the supporting Perl modules.                                    |
 | **Correction**   | Restart the WPSS Open Data Tool; if the problem persists send an email to PlanificationWeb-WebPlanning@tpsgc-pwgsc.gc.ca. |
+
+[**To Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#contents)
 
 ### 500 Internal Server Error
 When analysing data, the WPSS Open Data Tool may report a “500 Internal server error”. This may be due to a limitation on the Web server and not the WPSS Open Data Tool. The problem may be due to the Web server not handling the “Range” setting in the HTTP GET operation. The WPSS Open Data Tool sets a size limit on GET operations to avoid getting extremely large documents.
@@ -322,6 +336,8 @@ This section describes the criteria the WPSS Open Data Tool uses to verify the c
 | |That XML dictionary files contain duplicate terms.
 | |That if multiple XML dictionary files are specified, that they all contain the same terms with no extra terms or missing term.|
 
+[**To Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#contents)
+
 ### OD_CSV_1 – CSV Data
 | | |
 |----------------|---------------|
@@ -351,6 +367,8 @@ This section describes the criteria the WPSS Open Data Tool uses to verify the c
 |----------------|---------------|
 | **Description**  | Character encoding requirements. |
 | **Checks**       | That the content of the dataset file is UTF-8 encoded.|
+
+[**To Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#contents)
 
 ### OD_API_3 – Mark-up language requirements
 | | |
