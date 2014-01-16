@@ -10,18 +10,21 @@ The PWGSC WPSS Validation Tool provides web developers and quality assurance tes
 
 To download the tool and guides go to [WET-WPSS Repository](https://github.com/wet-boew/wet-boew-wpss).
 
+
+***
+
+
 ## Before You Begin
 Before downloading and using the WPSS Validations tools, review the following:
 * [Read Me (4.01)](https://github.com/wet-boew/wet-boew-wpss/wiki/Wpss-validation-tool-4.01-readme)
 * [System Requirements/Install Instructions](https://github.com/wet-boew/wet-boew-wpss/wiki/System-Requirements-Install-Instructions)
+
+
+***
+
 
 ## Documentation
 
 * WPSS Validation Tool User Guide
 * Validation Tool Test Cases
 * [Open Data Validation Tool User Guide](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide) (includes open data test cases)
-
-## Documentation Francais
-
-* User Guide
-* Test Cases
