@@ -334,4 +334,4 @@ This section describes the criteria the WPSS Open Data Tool uses to verify the c
 | **Description**  | CSV header row. |
 | **Checks**       | That CSV data files have a header row containing data dictionary terms.|
 
-[To Top](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
+[To Top](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#contents)
