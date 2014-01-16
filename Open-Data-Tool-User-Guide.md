@@ -257,3 +257,81 @@ Using a simple text file editor, such as WordPad:
 3. Remove the leading ‘#’ character from the #User_Agent_Max_Size 0.
 
 This functionality is not available through the user interface, only by directly editing the configuration file.
+
+## Test Cases
+This section describes the criteria the WPSS Open Data Tool uses to verify the content submitted for the Open Data initiative.
+
+### OD_1 - Open data URL
+| | |
+|----------------|---------------|
+| **Description**  | Open data URL. |
+| **Checks**       | That the dataset file (dictionary, data and resource) exists.                            |
+| **Does Not Check**   | That the dataset file is available to the public. For example, available on the Internet. |
+	
+### OD_2 - Character encoding requirements
+| | |
+|----------------|---------------|
+| **Description**  | Character encoding requirements. |
+| **Checks**       | That the content of the dataset file is UTF-8 encoded.|
+
+### OD_3 – Mark-up language requirements
+| | |
+|----------------|---------------|
+| **Description**     | Mark-up language requirements. |
+| **Checks**           | The dataset dictionary file has an acceptable mime-type of TXT or XML.
+| |The dataset file has an acceptable mime-type of CSV or XML.
+| |The data files have content.
+| |The CSV data files are well formed. That is, properly delimited and quoted.
+| |The TXT dictionary files have content.
+| |The XML dictionary files have content.
+| |The XML data files are well formed with nested and closed tags.|
+| **Does Not Check**           | That the XML dictionary files contain terms and definitions, such as no fixed schema or XML dictionary files.
+| |That XML dictionary files contain duplicate terms.
+| |That if multiple XML dictionary files are specified, that they all contain the same terms with no extra terms or missing term.|
+
+### OD_CSV_1 – CSV Data
+| | |
+|----------------|---------------|
+| **Description**  | CSV Data. |
+| **Checks**       | That CSV data files have the same number of fields in each row.
+| | If at least 25% of the fields on the first row of a CSV data file matches the data dictionary terms, then checks to see if all fields match the dictionary terms.|
+
+### OD_TXT_1 – TXT Dictionary
+| | |
+|----------------|---------------|
+| **Description**  | TXT Dictionary. |
+| **Checks**       | The TXT dictionary files are coded such that terms are followed by one blank line before the definition.
+| | The TXT dictionary files are coded such that the terms consist of exactly one line of text.
+| | The TXT dictionary files with multiple terms have at least two blank lines between a definition and a subsequent term.
+| | The TXT dictionary files do not have duplicate terms.
+| | If multiple TXT dictionary files are specified that they all contain the same terms. That means no extra terms or missing terms.|
+
+### OD_API_1 - Open data URL
+| | |
+|----------------|---------------|
+| **Description**  | Open data URL. |
+| **Checks**       | If the API URL exists.|
+| **Does Not Check**   | That the API URL is available to the public. For example, available on the Internet.|
+
+### OD_API_2 - Character encoding requirements
+| | |
+|----------------|---------------|
+| **Description**  | Character encoding requirements. |
+| **Checks**       | That the content of the dataset file is UTF-8 encoded.|
+
+### OD_API_3 – Mark-up language requirements
+| | |
+|----------------|---------------|
+| **Description**  | Mark-up language requirements. |
+| **Checks**       | If the API has an acceptable mime-type (JSON or XML).
+| | That API has content.
+| | That JSON content is well formed (i.e. properly delimited and quoted).
+| | That XML content is well formed (i.e. nested and closed tags).|
+
+### TP_PW_OD_CSV_1 – CSV Header Row
+| | |
+|----------------|---------------|
+| **Description**  | CSV header row. |
+| **Checks**       | That CSV data files have a header row containing data dictionary terms.|
+
+[To Top](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
