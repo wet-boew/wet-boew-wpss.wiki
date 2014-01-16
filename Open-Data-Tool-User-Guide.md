@@ -5,15 +5,15 @@ December 20, 2013
 
 [Introduction](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#introduction)
 
-  [Tool Limitations](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#tool-limitations)
+[Tool Limitations](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#tool-limitations)
 
 [Installation] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#installation)
 
-  [System Requirements] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#system-  requirements)
+[System Requirements] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#system-  requirements)
 
-  [Remove Existing .pl File Associations] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#remove-existing-pl-file-associations)
+[Remove Existing .pl File Associations] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#remove-existing-pl-file-associations)
 
-  [Installing the WPSS Open Data Tool] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#installing-the-wpss-open-data-tool)
+[Installing the WPSS Open Data Tool] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#installing-the-wpss-open-data-tool)
 
 [Uninstall] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#uninstall)
 
@@ -367,4 +367,4 @@ This section describes the criteria the WPSS Open Data Tool uses to verify the c
 | **Description**  | CSV header row. |
 | **Checks**       | That CSV data files have a header row containing data dictionary terms.|
 
-[To Top](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#contents)
+[**To Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#contents)
