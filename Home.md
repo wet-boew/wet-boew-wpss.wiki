@@ -25,6 +25,6 @@ Before downloading and using the WPSS Validations tools, review the following:
 
 ## Documentation
 
-* WPSS Validation Tool User Guide
+* [WPSS Validation Tool User Guide](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide)
 * Validation Tool Test Cases
 * [Open Data Validation Tool User Guide](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide) (includes open data test cases)
