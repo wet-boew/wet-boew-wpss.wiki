@@ -218,7 +218,7 @@ The **Results Window** includes three tabs containing the output of an individua
 If you need to stop the analysis while it is running, in the Results Window, go to **Options > Stop Crawl**. This stops the WPSS Open Data Tool after processing the current document. The results include a note at the bottom of each output tab in the Results Window indicating that the analysis was aborted.
 
 ### Reporting Passes and Fails
-The default behaviour of the analysis tools is to report only URLs that fail checks. You can view results for both passes and fails. To see both passes and fails, in the WPSS Open Data Tool window, go to Options > Report Fails and Passes. The URL for documents that pass checks are recorded in the results output.
+The default behaviour of the analysis tools is to report only URLs that fail checks. You can view results for both passes and fails. To see both passes and fails, in the WPSS Open Data Tool window, go to **Options > Report Fails and Passes**. The URL for documents that pass checks are recorded in the results output.
 To see only failed pages, go to **Options > Report Fails Only**.
 
 ### Saving Results
