@@ -3,53 +3,97 @@ January 8, 2014
 
 ## Contents
 
-Contents
-Introduction
-Tool Limitations
-Tool Risks
-What’s New
-Installation
-System Requirements
-Remove Existing .pl File Associations
-Installing the WPSS Tool
-Uninstall
-Uninstalling Perl
-Uninstalling Python
-Using the WPSS Validation Tool
-Site Details Tab
-Entering URLs
-Saving Site Details
-Loading Site Details
-Login/Logout Tab
-Login/Logout URLs
-Crawling a Site and Analysing Documents
-Direct HTML Input Tab
-URL List Tab
-Configuration Tab
-Results Window
-Saving Analysis Results
-Stopping Crawler and Analysis
-Application Login
-Web Server Protected Sites
-Reporting Passes and Fails
-Capture HTML Content on Errors
-Command Line Interface
-Crawl a Site
-Crawl a site with a login
-Analyse a block of HTML code
-Analyse a list of URLs
-Program Status and Progress
-Viewing Results
-Language Switching
-Configuration Files
-Domain Network Scope
-Domain Alias Map
-Troubleshooting
-Entry Page Rewritten
-Forbidden by robots.txt
-User Agent String
-Perl Command Line Interpreter Error
-500 Internal Server Error
+[Introduction](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#introduction)
+
+[Tool Limitations](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#tool-limitations)
+
+[Tool Risks](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#tool-risks)
+
+[What’s New](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#whats-new)
+
+[Installation](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#installation)
+
+[System Requirements](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#system-requirements)
+
+[Remove Existing .pl File Associations](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#remove-existing-pl-file-associations)
+
+[Installing the WPSS Tool](https://github.com/wet-boew/wet-boew-wpss/wiki/installing-the-wpss-tool)
+
+[Uninstall](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#uninstall)
+
+[Uninstalling Perl](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#uninstalling-perl)
+
+[Uninstalling Python](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#uninstalling-python)
+
+[Using the WPSS Validation Tool](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#using-the-wpss-validation-tool)
+
+[Site Details Tab](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#site-details-tab)
+
+[Entering URLs](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#entering-urls)
+
+[Saving Site Details](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#saving-site-details)
+
+[Loading Site Details](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#loading-site-details)
+
+[Login/Logout Tab](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#loginlogout-tab)
+
+[Login/Logout URLs](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#loginlogout-urls)
+
+[Crawling a Site and Analysing Documents](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#crawling-a-site-and-analysing-documents)
+
+[Direct HTML Input Tab](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#direct-html-input-tab)
+
+[URL List Tab](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#url-list-tab)
+
+[Configuration Tab](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#configuration-tab)
+
+[Results Window](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#results-window)
+
+[Saving Analysis Results](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#saving-analysis-results)
+
+[Stopping Crawler and Analysis](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#stopping-crawler-and-analysis)
+
+[Application Login](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#application-login)
+
+[Web Server Protected Sites](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#web-server-protected-sites)
+
+[Reporting Passes and Fails](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#reporting-passes-and-fails)
+
+[Capture HTML Content on Errors](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#capture-html-content-on-errors)
+
+[Command Line Interface](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#command-line-interface)
+
+[Crawl a Site](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#crawl-a-site)
+
+[Crawl a site with a login](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#crawl-a-site-with-a-login)
+
+[Analyse a block of HTML code](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#analyse-a-block-of-html-code)
+
+[Analyse a list of URLs](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#analyse a list of urls)
+
+[Program Status and Progress](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#program-status-and-progress)
+
+[Viewing Results](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#viewing-results)
+
+[Language Switching](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#language-switching)
+
+[Configuration Files](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#configuration-files)
+
+[Domain Network Scope](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#domain-network-scope)
+
+[Domain Alias Map](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#domain-alias-map)
+
+[Troubleshooting](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#troubleshooting)
+
+[Entry Page Rewritten](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#entry-page-rewritten)
+
+[Forbidden by robots.txt](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#forbidden-by-robotstxt)
+
+[User Agent String](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#user-agent-string)
+
+[Perl Command Line Interpreter Error](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#perl-command-line-interpreter-error)
+
+[500 Internal Server Error](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#500-internal-server-error)
 
 ***
 
@@ -183,11 +227,11 @@ Alternatively, using Windows Explorer, navigate to the **C:\Program Files\WPSS_T
 
 The main window consists of five tabs:
 
-- Site Details is for entering URL information for crawling a site.
-- Login/Logout is for entering site or application login/logout information.
-- Direct HTML Input is for pasting in HTML code.
-- URL List is for entering a list of URLs.
-- Configuration is for configuring the WPSS Validation Tool options. 
+- **Site Details** is for entering URL information for crawling a site.
+- **Login/Logout** is for entering site or application login/logout information.
+- **Direct HTML Input** is for pasting in HTML code.
+- **URL List** is for entering a list of URLs.
+- **Configuration **is for configuring the WPSS Validation Tool options. 
  
 ### Site Details Tab
 To crawl and analyse the documents on a site, enter the URLs for the site and entry page addresses into the WPSS Validation Tool. Use the Site Details tab to enter this information. You need to enter the following details to properly define a site for crawling.
@@ -200,57 +244,41 @@ Enter the English and French URLs as well as the entry page names for the site.
 **English Directory** – The English URL to the directory containing all of the site’s documents (HTML documents, image files, CSS files, etc.).
 
 For example:
-- http://www.tpsgc-pwgsc.gc.ca/comm/index-eng.html 
-The English Directory is http://www.tpsgc-pwgsc.gc.ca/comm/
-- http://source.tpsgc-pwgsc.gc.ca/policy/text/index-e.html
-The English Directory is http://source.tpsgc-pwgsc.gc.ca/policy/
-- http://id-reo.tpsgc-pwgsc.gc.ca/public/ffchrdspl.do?page=acclhm&lang=en
-The English Directory is http://id-reo.tpsgc-pwgsc.gc.ca/public/ 
-- http://crownassets.pwgsc.gc.ca/mn-eng.cfm?snc=hm
-The English Directory is http://crownassets.pwgsc.gc.ca/ 
+- http://www.tpsgc-pwgsc.gc.ca/comm/index-eng.html - the English Directory is http://www.tpsgc-pwgsc.gc.ca/comm/
+- http://source.tpsgc-pwgsc.gc.ca/policy/text/index-e.html - the English Directory is http://source.tpsgc-pwgsc.gc.ca/policy/
+- http://id-reo.tpsgc-pwgsc.gc.ca/public/ffchrdspl.do?page=acclhm&lang=en - the English Directory is http://id-reo.tpsgc-pwgsc.gc.ca/public/ 
+- http://crownassets.pwgsc.gc.ca/mn-eng.cfm?snc=hm - the English Directory is http://crownassets.pwgsc.gc.ca/ 
 
 **English Entry Page** – The directory and file name of the English entry page. This is not the full URL, just the directory, file name and arguments portion. To find the entry page name, go to the site’s splash page to get the page referenced by the English language button.
 
 For example:
-- http://www.tpsgc-pwgsc.gc.ca/comm/index-eng.html 
-The English Entry Page is **index-eng.html**.
-- http://source.tpsgc-pwgsc.gc.ca/policy/text/index-e.html
-The English Entry Page is **text/index-e.html**.
-- http://id-reo.tpsgc-pwgsc.gc.ca/public/ffchrdspl.do?page=acclhm&lang=en
-The English Entry Page is **ffchrdspl.do?page=acclhm&lang=en**.
-- http://crownassets.pwgsc.gc.ca/mn-eng.cfm?snc=hm
-The English Entry Page is **mn-eng.cfm?snc=hm**.
+- http://www.tpsgc-pwgsc.gc.ca/comm/index-eng.html - the English Entry Page is **index-eng.html**.
+- http://source.tpsgc-pwgsc.gc.ca/policy/text/index-e.html - the English Entry Page is **text/index-e.html**.
+- http://id-reo.tpsgc-pwgsc.gc.ca/public/ffchrdspl.do?page=acclhm&lang=en - the English Entry Page is **ffchrdspl.do?page=acclhm&lang=en**.
+- http://crownassets.pwgsc.gc.ca/mn-eng.cfm?snc=hm - the English Entry Page is **mn-eng.cfm?snc=hm**.
 
 **French Directory** – This is the French URL to the directory containing all of the site’s documents (HTML documents, image files, CSS files, etc.). If the French Directory is the same as the English Directory, leave the field empty.
  
 For example:
 
-- http://www.tpsgc-pwgsc.gc.ca/comm/index-eng.html
-Leave the French Directory field left blank if  it is the same as the English directory.
-- http://source.tpsgc-pwgsc.gc.ca/politique/text/index-f.html
-The French Directory is http://source.tpsgc-pwgsc.gc.ca/politique. Since the directory name, “politique”, differs from the English name, “policy”, you must specify the French directory.
-- http://id-reo.tpsgc-pwgsc.gc.ca/public/ffchrdspl.do?page=acclhm&lang=fr
-Leave the French Directory field left blank if  it is the same as the English directory.
-- http://biensdelacouronne.tpsgc.gc.ca/mn-fra.cfm?snc=hm
-The French Directory is http://biensdelacouronne.tpsgc.gc.ca. The site has separate English and French domain names.
+- http://www.tpsgc-pwgsc.gc.ca/comm/index-eng.html - leave the French Directory field left blank if  it is the same as the English directory.
+- http://source.tpsgc-pwgsc.gc.ca/politique/text/index-f.html - the French Directory is http://source.tpsgc-pwgsc.gc.ca/politique. Since the directory name, “politique”, differs from the English name, “policy”, you must specify the French directory.
+- http://id-reo.tpsgc-pwgsc.gc.ca/public/ffchrdspl.do?page=acclhm&lang=fr - leave the French Directory field left blank if  it is the same as the English directory.
+- http://biensdelacouronne.tpsgc.gc.ca/mn-fra.cfm?snc=hm - the French Directory is http://biensdelacouronne.tpsgc.gc.ca. The site has separate English and French domain names.
 
 **French Entry Page** – The directory and file name of the French entry page. This is not the full URL; only the directory, file name and arguments portion. To find the entry page name, go to the site’s splash page to get the page referenced by the French language button.
 
 For example:
-- http://www.tpsgc-pwgsc.gc.ca/comm/index-fra.html
-The French Entry Page is **index-fra.html**.
-- http://source.tpsgc-pwgsc.gc.ca/politique/text/index-f.html
-The French Entry Page is **text/index-f.html**.
-- http://id-reo.tpsgc-pwgsc.gc.ca/public/ffchrdspl.do?page=acclhm&lang=fr
-The French Entry Page is **ffchrdspl.do?page=acclhm&lang=fr**.
-- http://biensdelacouronne.tpsgc.gc.ca/mn-fracfm?snc=hm
-The French Entry Page is **mn-fra.cfm?snc=hm**.
+- http://www.tpsgc-pwgsc.gc.ca/comm/index-fra.html - the French Entry Page is **index-fra.html**.
+- http://source.tpsgc-pwgsc.gc.ca/politique/text/index-f.html - the French Entry Page is **text/index-f.html**.
+- http://id-reo.tpsgc-pwgsc.gc.ca/public/ffchrdspl.do?page=acclhm&lang=fr - the French Entry Page is **ffchrdspl.do?page=acclhm&lang=fr**.
+- http://biensdelacouronne.tpsgc.gc.ca/mn-fracfm?snc=hm - the French Entry Page is **mn-fra.cfm?snc=hm**.
 
 **Crawl Limit** – The maximum number of URLs the WPSS Validation Tool will retrieve and analyse from the site. The URLs include all file types, HTML, PDF, images, CSS files, etc. To crawl the entire site, enter 0 (zero).
 
 ### Saving Site Details
 
-You can save the site details in a configuration file for sharing or easy access if you want to use the WPSS Validation Tool on the site again. Note that the Tool only saves the information from the Site Details tab.
+You can save the site details in a configuration file for sharing or easy access if you want to use the WPSS Validation Tool on the site again. Note that the Tool only saves the information from the **Site Details** tab.
 
 **To save the site configuration:**
 
@@ -262,7 +290,7 @@ To best manage site configuration files, it is suggested that you save the confi
 
 ### Loading Site Details
 
-You can load a previously saved site configuration. Loading a saved configuration file loads the Site Details tab fields. Once loaded, you can modify the information if required.
+You can load a previously saved site configuration. Loading a saved configuration file loads the **Site Details** tab fields. Once loaded, you can modify the information if required.
 
 **To open a saved site configuration:**
 
@@ -276,23 +304,23 @@ The WPSS Validation Tool can crawl application sites that have a simple login pa
 ![Login Logout tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/VT_login_details.png)
  
 ### Login/Logout URLs
-English Login Page – The directory and file name of the English login page. This is not the full URL; just the directory, file name and arguments portion. For example:
+**English Login Page** – The directory and file name of the English login page. This is not the full URL; just the directory, file name and arguments portion. For example:
 
 - http://crownassets.pwgsc.gc.ca/mn-eng.cfm?snc=hm - 
-The English Login Page is **mn-eng.cfm?snc=ouv-log&ouvlog=1**.
+the English Login Page is **mn-eng.cfm?snc=ouv-log&ouvlog=1**.
 
 **English Logout Page** – The directory and file name of the English logout page. This is not the full URL; just the directory, file name and arguments portion. For example:
 
-- http://crownassets.pwgsc.gc.ca/mn-eng.cfm?snc=hm - The English Logout Page is **mn-eng.cfm?snc=ouv-log&ouvlog=1&vndsld=0.**
+- http://crownassets.pwgsc.gc.ca/mn-eng.cfm?snc=hm - the English Logout Page is **mn-eng.cfm?snc=ouv-log&ouvlog=1&vndsld=0.**
 
 **French Login Page** – The directory and file name of the French login page. This is not the full URL; just the directory, file name and arguments portion. For example:
 
-- http://biensdelacouronne.tpsgc.gc.ca/mn-eng.cfm?snc=hm - The French Login Page is **mn-fra.cfm?snc=ouv-log&ouvlog=1**.
+- http://biensdelacouronne.tpsgc.gc.ca/mn-eng.cfm?snc=hm - the French Login Page is **mn-fra.cfm?snc=ouv-log&ouvlog=1**.
 
 **French Logout Page** – The directory and file name of the French logout page. This is not the full URL; just the directory, file name and arguments portion. For example:
 
 - http://biensdelacouronne.tpsgc.gc.ca/mn-eng.cfm?snc=hm - 
-The French Logout Page is **mn-fra.cfm?snc=ouv-log&ouvlog=1&vndsld=0**.
+the French Logout Page is **mn-fra.cfm?snc=ouv-log&ouvlog=1&vndsld=0**.
 
 **Login Form Name** – If the login page contains more than one form, for example a search form along with the login form, then you must specify the name of the form. The name is the value of the name or id field on the form. If there is only one form on the login page, you can leave the field blank.
 
@@ -302,7 +330,7 @@ Once you have completed the configuration details for the site you want to crawl
 The WPSS Validation Tool begins to crawl the site and analyses each of its documents. The results appear in the Results Window.
 
 ## Direct HTML Input Tab
-You can analyse a single HTML page or selection of HTML if you need to verify one particular page or chunk HTML code. To analyse specific HTML, select the **Direct HTML Input** tab and paste your HTML code into the text area. Select **Check **to begin the analysis. Results appear in the Results Window. 
+You can analyse a single HTML page or selection of HTML if you need to verify one particular page or chunk HTML code. To analyse specific HTML, select the **Direct HTML Input** tab and paste your HTML code into the text area. Select **Check** to begin the analysis. Results appear in the Results Window. 
 
 ![Direct HTML Input tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/VT_direct_HTML.png)
  
@@ -316,7 +344,7 @@ To begin the analysis, click **Check URL List**. The results appear in the Resul
 ![URL List tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/VT_url_list.png)
  
 ## Configuration Tab
-The **Configuration **tab enables you to select options for the analysis tools.
+The **Configuration** tab enables you to select options for the analysis tools.
 
 ![Configuration tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/VT_configuration_teb.png) 
  
@@ -458,11 +486,11 @@ In addition to the above results, some HTML reports are also generated and saved
 
 It is suggested that you use the same base name of the results as the site profile name, and save the results in the in the **C:\Program Files\WPSS_Tool\results** folder.
 
-## Stopping Crawler and Analysis
+### Stopping Crawler and Analysis
 
 If you need to stop the analysis while it is running, in the Results Window, go to **Options > Stop Crawl**. This stops the WPSS Validation Tool after processing the current document. The results includes note to the bottom of each output tab indicating that analysis was aborted.
 
-## Application Login
+### Application Login
 
 If the site being analysed is an application with a login page specified in the **Site Details** tab, the WPSS Validation Tool must be able login to the application to view pages behind the login. When the WPSS Validation Tool reaches the English login page, a Login window appears to provide application credentials. All of the input fields listed in the login form are presented to the user in a login window. The order of the fields may be different than what appears on the web page.
 
@@ -677,12 +705,13 @@ Using a simple text file editor, such as WordPad:
 1. Open the file **c:\Program Files\wpss_tool\conf\wpss_tool.config**.
 2. Locate the following lines in the file:
 
-    #
+    ```#
     # Max User Agent Size limits the size of files accepted in a GET
     # request. A value of 0 means we can accept documents of any size.
     # A value of 0 also removes the Range field from the HTTP header.
     #
     #User_Agent_Max_Size 0
+    ```
 
 3. Remove the leading ‘#’ character from the #User_Agent_Max_Size 0.
 
