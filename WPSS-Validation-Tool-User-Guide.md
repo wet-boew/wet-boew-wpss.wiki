@@ -128,6 +128,8 @@ The validation tool includes a crawler that follows links and retrieves web docu
 - Ensure entry page URLs for the sites are accurate so the crawler does not go beyond the site being analysed.
 - Ensure that document retrieval from the site being analysed, and any links to other sites, do not impose excessive loads on web servers and the network.
 
+[https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents](To Top of Page)
+
 ### What’s New
 
 Version 4.0 includes a number of enhancements. These include:
@@ -167,6 +169,8 @@ If you do not have the Perl or Python, you will need to install them manually. Y
 - ActiveState Perl 5.14 [http://www.activestate.com/activeperl/downloads](http://www.activestate.com/activeperl/downloads)
 
 For the Perl and Python installs, accept the default settings during the installation process.
+
+[https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents](To Top of Page)
  
 ### Remove Existing .pl File Associations
 
@@ -208,6 +212,8 @@ Go to **Start > Programs > WPSS_Tool > Uninstall**.
 2. Click **Add or Remove Programs**.
 3. Locate the Strawberry or ActivePerl installation and click **Remove**.
 
+[https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents](To Top of Page)
+
 ### Uninstalling Python
 
 **To remove the Python installation:**
@@ -238,6 +244,8 @@ To crawl and analyse the documents on a site, enter the URLs for the site and en
 
 ![Site Details tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/VT_details_tab.png) 
  
+[https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents](To Top of Page)
+
 #### Entering URLs
 Enter the English and French URLs as well as the entry page names for the site.
 
@@ -276,6 +284,8 @@ For example:
 
 **Crawl Limit** – The maximum number of URLs the WPSS Validation Tool will retrieve and analyse from the site. The URLs include all file types, HTML, PDF, images, CSS files, etc. To crawl the entire site, enter 0 (zero).
 
+[https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents](To Top of Page)
+
 ### Saving Site Details
 
 You can save the site details in a configuration file for sharing or easy access if you want to use the WPSS Validation Tool on the site again. Note that the Tool only saves the information from the **Site Details** tab.
@@ -303,6 +313,8 @@ The WPSS Validation Tool can crawl application sites that have a simple login pa
 
 ![Login Logout tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/VT_login_details.png)
  
+[https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents](To Top of Page)
+
 ### Login/Logout URLs
 **English Login Page** – The directory and file name of the English login page. This is not the full URL; just the directory, file name and arguments portion. For example:
 
@@ -335,6 +347,8 @@ You can analyse a single HTML page or selection of HTML if you need to verify on
 ![Direct HTML Input tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/VT_direct_HTML.png)
  
 You can also configure how the WPSS Validation Tool analyses the HTML by going to the Configuration tab. For more information on the configuration options, see the section, [Configuration Tab](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#configuration-tab).
+
+[https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents](To Top of Page)
 
 ## URL List Tab
 The **URL List** tab enables you to enter a list of URLs for analysis. You can either type the URLs directly into the text area or load them from a file.
@@ -434,6 +448,8 @@ Options include:
 - Ignore robots.txt
 - Respect robots.txt
 
+[https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents](To Top of Page)
+
 ## Results Window
 
 The **Results Window** contains a number of tabs containing the output of an individual analysis from the WPSS Validation Tool. The output in each tab includes a header that lists the English and French site directory URLs along with the time and date when the analysis started. 
@@ -490,6 +506,8 @@ It is suggested that you use the same base name of the results as the site profi
 
 If you need to stop the analysis while it is running, in the Results Window, go to **Options > Stop Crawl**. This stops the WPSS Validation Tool after processing the current document. The results includes note to the bottom of each output tab indicating that analysis was aborted.
 
+[https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents](To Top of Page)
+
 ### Application Login
 
 If the site being analysed is an application with a login page specified in the **Site Details** tab, the WPSS Validation Tool must be able login to the application to view pages behind the login. When the WPSS Validation Tool reaches the English login page, a Login window appears to provide application credentials. All of the input fields listed in the login form are presented to the user in a login window. The order of the fields may be different than what appears on the web page.
@@ -518,6 +536,8 @@ To stop an analysis when an error in an application occurs, in the WPSS Validati
 When selected, the crawler and analysis tools will stop when it detects an error. Once stopped, you have the option to save the HTML content, or to continue on with the next document. The saved content includes HTML comments at the top of the file providing the full URL of the document along with the WPSS Validation Tool error message.
 
 To turn off this option, in the WPSS Validation Tool window go to **Options > Continue on Error**.
+
+[https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents](To Top of Page)
 
 ## Command Line Interface
 The WPSS Validation Tool is available from both the GUI interface and from the command prompt.
@@ -575,6 +595,8 @@ To crawl a site or application that has a login, use the command:
 
      wpss_tool.pl –cli –c <crawl file> -login <credentials file>
 
+[https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents](To Top of Page)
+
 ### Analyse a block of HTML code
 
 To analyse a block of HTML mark-up, the command…
@@ -630,6 +652,8 @@ The results of an analysis are stored in a number of files. Each file name inclu
 It is suggested that you use the same base name of the results as the site profile name, and save the results in the in the **C:\Program Files\WPSS_Tool\results** folder.
 
 You can view the results files with any program that can display plain text files, such as WordPad.
+
+[https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents](To Top of Page)
 
 ### Language Switching
 You can toggle the language of the analysis results using a command line option.
@@ -716,3 +740,5 @@ Using a simple text file editor, such as WordPad:
 3. Remove the leading ‘#’ character from the #User_Agent_Max_Size 0.
 
 This functionality is not available through the user interface, only by directly editing the configuration file.
+
+[https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents](To Top of Page)
