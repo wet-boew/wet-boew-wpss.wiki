@@ -632,39 +632,58 @@ This provides a mapping of domain names and their aliases.
 ## Troubleshooting
 
 ### Entry Page Rewritten
-Message	Entry page http://webdev02.pwgsc.gc.ca/comm/index-eng.html rewritten to http://webdev02.tpsgc-pwgsc.gc.ca/comm/index-eng.html
-Cause	The entry page provided for the site configuration is redirected by the web server.
-Correction	Provide the rewritten entry page URL in the site configuration.
 
-44.	Forbidden by robots.txt
-Message	Failed to get URL http://ssi-iss.tpsgc-pwgsc.gc.ca/index-eng.html, error is 403 Forbidden by robots.txt.
-Cause	The site has a robots.txt file that prohibits crawlers from accessing the site. The Tool honours robots, and unable to analyse the site.
-Correction	Go to the Configuration tab and select Ignore robots.txt for the robots.txt handling option.
-45.	User Agent String
+| | |
+|----------------|---------------|
+| **Message**  | Entry page http://webdev02.pwgsc.gc.ca/comm/index-eng.html rewritten to http://webdev02.tpsgc-pwgsc.gc.ca/comm/index-eng.html|
+| **Cause**       | The entry page provided for the site configuration is redirected by the web server.|
+| **Correction**   | Provide the rewritten entry page URL in the site configuration.|
+
+### Forbidden by robots.txt
+
+| | |
+|----------------|---------------|
+| **Message**  | Failed to get URL http://ssi-iss.tpsgc-pwgsc.gc.ca/index-eng.html, error is _403 Forbidden by robots.txt_.|
+| **Cause**       | The site has a robots.txt file that prohibits crawlers from accessing the site. The Tool honours robots, and unable to analyse the site.|
+| **Correction**   | Go to the **Configuration **tab and select **Ignore robots.txt** for the **robots.txt handling** option.|
+
+### User Agent String
 The validation tools have their own User Agent string that is different from a user’s browser. Some sites look at the User Agent string and present different output depending upon its value, for example, checking for a minimum browser version.
-Message	Varies
-Cause	The validation tools User Agent string not recognized by the site being analysed.
-Correction	Change site to not depend on a specific User Agent string and/or browser.
 
-46.	Perl Command Line Interpreter Error
+| | |
+|----------------|---------------|
+| **Message**  | Varies|
+| **Cause**       | The validation tools User Agent string not recognized by the site being analysed.|
+| **Correction**   | Change site to not depend on a specific User Agent string and/or browser.|
+
+### Perl Command Line Interpreter Error
 The WPSS Validation Tool uses a number of Perl modules. These modules may have errors that cause the program to fail. You may encounter the following message:
+
+![Perl Command Line Error](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/perl_error_message.png)
+
+| | |
+|----------------|---------------|
+| **Message**  | Perl Command Line Interpreter has encountered a problem and needs to close.|
+| **Cause**       | An error in the supporting Perl modules.|
+| **Correction**   | Restart the WPSS Validation Tool, if the problem persists send an email to PlanificationWeb-WebPlanning@tpsgc-pwgsc.gc.ca.|
  
-Message	Perl Command Line Interpreter has encountered a problem and needs to close.
-Cause	An error in the supporting Perl modules..
-Correction	Restart the WPSS Validation Tool, if the problem persists send an email to PlanificationWeb-WebPlanning@tpsgc-pwgsc.gc.ca
+### 500 Internal Server Error
+When analysing some sites, the WPSS Validation Tool may report a 500 Internal server error. This may be due to a limitation on the Web server and not the WPSS Validation Tool. The problem may be due to the Web server not handling the “Range” setting in the HTTP GET operation. The WPSS Validation Tool sets a size limit on GET operations to avoid getting extremely large documents.
 
-47.	500 Internal Server Error
-When analysing some sites, the WPSS Validation Tool may report a 500 Internal server error. This may be due to a limitation on the Web server and not the WPSS Validation Tool. The problem may be due to the Web server not handling the “Range” setting in the HTTP GET operation. The WPSS Validation Tool sets a size limit on GET operations to avoid getting extremely large documents. 
 To avoid this error, you can change the WPSS Validation Tool configuration file setting to not include the “Range” setting in a HTTP GET operation.
-Using a simple text file editor, such as WordPad: 
-1.	Open the file c:\Program Files\wpss_tool\conf\wpss_tool.config.
-2.	Locate the following lines in the file:
 
-#
-# Max User Agent Size limits the size of files accepted in a GET
-# request. A value of 0 means we can accept documents of any size.
-# A value of 0 also removes the Range field from the HTTP header.
-#
-#User_Agent_Max_Size 0
-3.	Remove the leading ‘#’ character from the #User_Agent_Max_Size 0.
+Using a simple text file editor, such as WordPad:
+ 
+1. Open the file **c:\Program Files\wpss_tool\conf\wpss_tool.config**.
+2. Locate the following lines in the file:
+
+    #
+    # Max User Agent Size limits the size of files accepted in a GET
+    # request. A value of 0 means we can accept documents of any size.
+    # A value of 0 also removes the Range field from the HTTP header.
+    #
+    #User_Agent_Max_Size 0
+
+3. Remove the leading ‘#’ character from the #User_Agent_Max_Size 0.
+
 This functionality is not available through the user interface, only by directly editing the configuration file.
