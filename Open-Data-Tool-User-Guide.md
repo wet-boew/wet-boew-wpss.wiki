@@ -175,7 +175,7 @@ To analyse the documents identified for the Open Data Registry, enter the URLs f
 ![Open Data tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/OD_opendata_tab.png)
  
 ### Configuration Tab
-The **Configuration ** tab enables you to select the option for the analysis. There is currently only one profile to select.
+The **Configuration** tab enables you to select the option for the analysis. There is currently only one profile to select.
 
 ![Configuration tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/OD_config_tab.png)
 
