@@ -270,36 +270,55 @@ You can load a previously saved site configuration. Loading a saved configuratio
 2. Locate the folder and file.
 3. Select **OK**.
 
-18.	Login/Logout Tab
+## Login/Logout Tab
 The WPSS Validation Tool can crawl application sites that have a simple login page consisting of a single form for login credentials. If the site has a login, then you must include additional data items. If the site does not have a login, these fields can remain blank.
+
+![Login Logout tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/VT_login_details.png)
  
-19.	Login/Logout URLs
+### Login/Logout URLs
 English Login Page – The directory and file name of the English login page. This is not the full URL; just the directory, file name and arguments portion. For example:
-•	http://crownassets.pwgsc.gc.ca/mn-eng.cfm?snc=hm 
-The English Login Page is mn-eng.cfm?snc=ouv-log&ouvlog=1.
-English Logout Page – The directory and file name of the English logout page. This is not the full URL; just the directory, file name and arguments portion. For example:
-•	http://crownassets.pwgsc.gc.ca/mn-eng.cfm?snc=hm
-The English Logout Page is mn-eng.cfm?snc=ouv-log&ouvlog=1&vndsld=0.
-French Login Page – The directory and file name of the French login page. This is not the full URL; just the directory, file name and arguments portion. For example:
-•	http://biensdelacouronne.tpsgc.gc.ca/mn-eng.cfm?snc=hm
-The French Login Page is mn-fra.cfm?snc=ouv-log&ouvlog=1.
-French Logout Page – The directory and file name of the French logout page. This is not the full URL; just the directory, file name and arguments portion. For example:
-•	http://biensdelacouronne.tpsgc.gc.ca/mn-eng.cfm?snc=hm
-The French Logout Page is mn-fra.cfm?snc=ouv-log&ouvlog=1&vndsld=0.
-Login Form Name – If the login page contains more than one form, for example a search form along with the login form, then you must specify the name of the form. The name is the value of the name or id field on the form. If there is only one form on the login page, you can leave the field blank.
-20.	Crawling a Site and Analysing Documents
-Once you have completed the configuration details for the site you want to crawl, click Check Site on the Site Details tab.
+
+- http://crownassets.pwgsc.gc.ca/mn-eng.cfm?snc=hm - 
+The English Login Page is **mn-eng.cfm?snc=ouv-log&ouvlog=1**.
+
+**English Logout Page** – The directory and file name of the English logout page. This is not the full URL; just the directory, file name and arguments portion. For example:
+
+- http://crownassets.pwgsc.gc.ca/mn-eng.cfm?snc=hm - The English Logout Page is **mn-eng.cfm?snc=ouv-log&ouvlog=1&vndsld=0.**
+
+**French Login Page** – The directory and file name of the French login page. This is not the full URL; just the directory, file name and arguments portion. For example:
+
+- http://biensdelacouronne.tpsgc.gc.ca/mn-eng.cfm?snc=hm - The French Login Page is **mn-fra.cfm?snc=ouv-log&ouvlog=1**.
+
+**French Logout Page** – The directory and file name of the French logout page. This is not the full URL; just the directory, file name and arguments portion. For example:
+
+- http://biensdelacouronne.tpsgc.gc.ca/mn-eng.cfm?snc=hm - 
+The French Logout Page is **mn-fra.cfm?snc=ouv-log&ouvlog=1&vndsld=0**.
+
+**Login Form Name** – If the login page contains more than one form, for example a search form along with the login form, then you must specify the name of the form. The name is the value of the name or id field on the form. If there is only one form on the login page, you can leave the field blank.
+
+## Crawling a Site and Analysing Documents
+Once you have completed the configuration details for the site you want to crawl, click **Check Site** on the **Site Details** tab.
+
 The WPSS Validation Tool begins to crawl the site and analyses each of its documents. The results appear in the Results Window.
-21.	Direct HTML Input Tab
-You can analyse a single HTML page or selection of HTML if you need to verify one particular page or chunk HTML code. To analyse specific HTML, select the Direct HTML Input tab and paste your HTML code into the text area. Select Check to begin the analysis. Results appear in the Results Window. 
+
+## Direct HTML Input Tab
+You can analyse a single HTML page or selection of HTML if you need to verify one particular page or chunk HTML code. To analyse specific HTML, select the **Direct HTML Input** tab and paste your HTML code into the text area. Select **Check **to begin the analysis. Results appear in the Results Window. 
+
+![Direct HTML Input tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/VT_direct_HTML.png)
  
 You can also configure how the WPSS Validation Tool analyses the HTML by going to the Configuration tab. For more information on the configuration options, see the section, “Configuration Tab”.
-22.	URL List Tab
-The URL List tab enables you to enter a list of URLs for analysis. You can either type the URLs directly into the text area or load them from a file.
-To begin the analysis, click Check URL List. The results appear in the Results Window.
+
+## URL List Tab
+The **URL List** tab enables you to enter a list of URLs for analysis. You can either type the URLs directly into the text area or load them from a file.
+
+To begin the analysis, click **Check URL List**. The results appear in the Results Window.
+
+![URL List tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/VT_url_list.png)
  
-23.	Configuration Tab
-The Configuration tab enables you to select options for the analysis tools. 
+## Configuration Tab
+The **Configuration **tab enables you to select options for the analysis tools.
+
+![Configuration tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/VT_configuration_teb.png) 
  
 401 status handling – Controls the behaviour of the WPSS Validation Tool if it encounters a 401 – Not Authorized code message.
 Options include:
