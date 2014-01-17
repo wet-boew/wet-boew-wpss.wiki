@@ -128,7 +128,7 @@ The validation tool includes a crawler that follows links and retrieves web docu
 - Ensure entry page URLs for the sites are accurate so the crawler does not go beyond the site being analysed.
 - Ensure that document retrieval from the site being analysed, and any links to other sites, do not impose excessive loads on web servers and the network.
 
-[Top of Page](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
+[**Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
 
 ### What’s New
 
@@ -170,7 +170,7 @@ If you do not have the Perl or Python, you will need to install them manually. Y
 
 For the Perl and Python installs, accept the default settings during the installation process.
 
-[Top of Page](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
+[**Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
  
 ### Remove Existing .pl File Associations
 
@@ -212,7 +212,7 @@ Go to **Start > Programs > WPSS_Tool > Uninstall**.
 2. Click **Add or Remove Programs**.
 3. Locate the Strawberry or ActivePerl installation and click **Remove**.
 
-[Top of Page](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
+[**Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
 
 ### Uninstalling Python
 
@@ -244,7 +244,7 @@ To crawl and analyse the documents on a site, enter the URLs for the site and en
 
 ![Site Details tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/VT_details_tab.png) 
  
-[Top of Page](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
+[**Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
 
 #### Entering URLs
 Enter the English and French URLs as well as the entry page names for the site.
@@ -284,7 +284,7 @@ For example:
 
 **Crawl Limit** – The maximum number of URLs the WPSS Validation Tool will retrieve and analyse from the site. The URLs include all file types, HTML, PDF, images, CSS files, etc. To crawl the entire site, enter 0 (zero).
 
-[Top of Page](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
+[**Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
 
 ### Saving Site Details
 
@@ -313,7 +313,7 @@ The WPSS Validation Tool can crawl application sites that have a simple login pa
 
 ![Login Logout tab](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/VT_login_details.png)
  
-[Top of Page](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
+[**Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
 
 ### Login/Logout URLs
 **English Login Page** – The directory and file name of the English login page. This is not the full URL; just the directory, file name and arguments portion. For example:
@@ -348,7 +348,7 @@ You can analyse a single HTML page or selection of HTML if you need to verify on
  
 You can also configure how the WPSS Validation Tool analyses the HTML by going to the Configuration tab. For more information on the configuration options, see the section, [Configuration Tab](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#configuration-tab).
 
-[Top of Page](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
+[**Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
 
 ## URL List Tab
 The **URL List** tab enables you to enter a list of URLs for analysis. You can either type the URLs directly into the text area or load them from a file.
@@ -448,7 +448,7 @@ Options include:
 - Ignore robots.txt
 - Respect robots.txt
 
-[Top of Page](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
+[**Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
 
 ## Results Window
 
@@ -506,7 +506,7 @@ It is suggested that you use the same base name of the results as the site profi
 
 If you need to stop the analysis while it is running, in the Results Window, go to **Options > Stop Crawl**. This stops the WPSS Validation Tool after processing the current document. The results includes note to the bottom of each output tab indicating that analysis was aborted.
 
-[Top of Page](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
+[**Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
 
 ### Application Login
 
@@ -537,7 +537,7 @@ When selected, the crawler and analysis tools will stop when it detects an error
 
 To turn off this option, in the WPSS Validation Tool window go to **Options > Continue on Error**.
 
-[Top of Page](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
+[**Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
 
 ## Command Line Interface
 The WPSS Validation Tool is available from both the GUI interface and from the command prompt.
@@ -595,7 +595,7 @@ To crawl a site or application that has a login, use the command:
 
      wpss_tool.pl –cli –c <crawl file> -login <credentials file>
 
-[https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents](To Top of Page)
+[**Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
 
 ### Analyse a block of HTML code
 
@@ -653,7 +653,7 @@ It is suggested that you use the same base name of the results as the site profi
 
 You can view the results files with any program that can display plain text files, such as WordPad.
 
-[Top of Page](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
+[**Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
 
 ### Language Switching
 You can toggle the language of the analysis results using a command line option.
@@ -741,4 +741,4 @@ Using a simple text file editor, such as WordPad:
 
 This functionality is not available through the user interface, only by directly editing the configuration file.
 
-[Top of Page](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
+[**Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/_preview#contents)
