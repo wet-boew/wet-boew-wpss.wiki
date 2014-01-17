@@ -237,7 +237,7 @@ The main window consists of five tabs:
 - **Login/Logout** is for entering site or application login/logout information.
 - **Direct HTML Input** is for pasting in HTML code.
 - **URL List** is for entering a list of URLs.
-- **Configuration **is for configuring the WPSS Validation Tool options. 
+- **Configuration** is for configuring the WPSS Validation Tool options. 
  
 ### Site Details Tab
 To crawl and analyse the documents on a site, enter the URLs for the site and entry page addresses into the WPSS Validation Tool. Use the Site Details tab to enter this information. You need to enter the following details to properly define a site for crawling.
