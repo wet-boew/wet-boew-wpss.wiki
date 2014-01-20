@@ -355,3 +355,158 @@ The Validation Tool reports invalid content errors for the metadata tags that do
 The Validation Tool checks for the set of required PDF file properties specified by a profile. The PWGSC PDF File Properties profile contains the following item:
 
 - Title
+
+## Accessibility Checking
+The accessibility checking module of the WPSS Validation Tool, also referred to Technical Quality Assurance (TQA) performs a number of accessibility tests on Web documents. A profile of test cases is used to determine which checks to perform and report on.
+
+### Accessibility Checking Profiles
+The Validation Tool uses the WCAG 2.0 – WCAG 2.0 test cases profile to check and create the report.
+
+A list of test cases in each profile is outlined below. Each test case details what the Validation Tool checks for, and if it does not fully implement the checkpoint, it details what is not checked. 
+
+Accessibility checking is limited to verifying that appropriate mark-up is used and/or text is supplied where needed. There is no checking on the value of the content. A test case can check if alternative text is provided, but it cannot check if the text is appropriate. For example, it can verify there is a description for an image, but cannot verify that the description is valid for that image.
+ 
+## WCAG 2.0
+This profile contains WCAG 2.0 test cases.
+
+
+### WCAG_2.0-F2 - 1.3.1 F2
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 1.3.1 due to using changes in text presentation to convey information without using the appropriate markup or text. |
+| **Checks For**       | Text styled to look like a heading using HTML mark-up (e.g. `<strong>`).|
+| **Does Not Check**   | Text styled to look like a heading using CSS.|
+||Images used to convey structural information.|
+
+### WCAG_2.0-F3 - 1.1.1 F3
+| | |
+|----------------|---------------|
+| **Description**  | Failure of success criterion 1.1.1 due to using CSS to include images that convey important information. |
+||Images are deemed non-decorative if they are specified through tool configuration (non-decorative image list) or if the first occurrence of an image in a site includes alt text.|
+| **Checks For**       | If non-decorative images are loaded using CSS.|
+| **Does Not Check**   | If the information is provided to assistive technologies and is also available when the CSS image is not displayed.|
+
+### CAG_2.0-F4 – 2.2.2 F4
+| | |
+|----------------|---------------|
+| **Description**  | Failure of success criterion 2.2.2 due to using _text-decoration:blink_ without a mechanism to sop it in less than five seconds. |
+| **Checks For**       | All styles for the _text-decoration_ property with a value of _blink_.|
+| **Does Not Check**   | If the styles are actually used within the document.|
+
+### WCAG_2.0-F16
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 2.2.2 due to including scrolling content where movement is not essential to the activity without also including a mechanism to pause and restart the content. |
+| **Checks For**       | The presence of a `<marquee>` tag.|
+| **Does Not Check**   | Any other mechanism, such as scripting, generates moving content.|
+
+### WCAG_2.0-F17 - 1.3.1, 4.1.1 F17
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 1.3.1 and 4.1.1 due to insufficient information in DOM to determine one-to-one relationships, for example, between labels with same id in HTML.|
+| **Checks For**       | The _accesskey_ and _for_ attribute values are unique.|
+||The attribute values that have an _idref_ value have a corresponding id value.|
+||The _accesskey_ values consist of a single character only.|
+||**Note:** Duplicate id values are reported under failure F77.|
+| **Does Not Check**   | For tables that use the _axis_ attribute, check that all values listed in the axis attribute have a corresponding id value in a table header cell in the same table.|
+||For client-side image maps, check that the value of the _usemap_ attribute has a corresponding id value if the _usemap_ attribute is not a URI.|
+
+### WCAG_2.2-F25 – 2.4.2 F25
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 2.4.2 due to the title of a page not identifying the contents.|
+| **Checks For**       | If title is missing.|
+||If the title is the same as the file name in the document URL.|
+||If the title matches any invalid values, such as “untitled”.|
+| **Does Not Check**   | Other invalid title values.|
+
+### WCAG_2.0-F30 - 1.1.1, 1.2.1 F30
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 1.1.1 and 1.2.1 due to using text alternatives that are not alternatives.|
+| **Checks For**       | If the _alt_ attribute matches the _src_ attribute for `<img>` tags.|
+||If the _alt_ attributes matches any invalid values in items such as photos, images, or graphs.|
+| **Does Not Check**   | Other text alternatives that are not text alternatives.|
+
+### WCAG_2.0-F32 - 1.3.2 F32
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 1.3.2 due to using white space characters to control spacing within a word.|
+| **Checks For**       | Whitespace inside words.|
+
+### WCAG_2.0-F38 - 1.1.1 F38
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 1.1.1 by omitting the _alt_ attribute for non-text content used for decorative purposes only in HTML.|
+||Images or applets are deemed decorative if they are specified through tool configuration (decorative image list) or if the first occurrence of an image or applet in a site has no alt text.|
+| **Checks For**       | If the _alt_ attribute is missing on decorative images or applets.|
+
+### WCAG_2.0-F39 - 1.1.1 F39
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 1.1.1 due to providing a text alternative that is not null (alt="spacer" or alt="image") for images that should be ignored by assistive technology.|
+||Images are deemed decorative if they are specified through tool configuration (decorative image list) or if the first occurrence of an image in a site has no alt text.|
+| **Checks For**       | If the _alt_ attribute is an empty string for images that are decorative. |
+
+### WCAG_2.0-F40 - 2.2.1, 2.2.4 F40
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 2.2.1 and 2.2.4 due to using meta redirect with a time limit.|
+| **Checks For**       | `<meta http-equiv=”refresh”>` with a timeout and a URL|
+
+### WCAG_2.0-F41 - 2.2.1, 2.2.4, 3.2.5 F41
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 2.2.1, 2.2.4 and 3.2.5 due to using meta refresh with a time limit. |
+| **Checks For**       | `<meta http-equiv=”refresh”>` with a timeout and a URL. |
+
+### WCAG_2.0-F42 - 1.3.1, 2.1.1 F42
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 1.3.1 and 2.1.1 due to using scripting events to emulate links in a way that is not programmatically determinable. |
+| **Checks For**       | _onclick_ or _onkeypress_ attributes on tags other than `<a>` `<area>` `<button>` `<input>` or `<select>`. |
+
+### WCAG_2.0-F43 - 1.3.1 F43
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 1.3.1 due to using structural markup in a way that does not represent relationships in the content.|
+| **Checks For**       | `<fieldset>` used outside a `<form>`.|
+||`<hr>` used as decoration (`<hr>` followed by another `<hr>`, or heading followed by `<hr>`).|
+| **Does Not Check**   | The semantic meaning of other tags.|
+
+### WCAG_2.0-F47 - 2.2.2 F47
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 2.2.2 due to using the _blink_ element. |
+| **Checks For**       | The `<blink>` tag. |
+
+### WCAG_2.0-F54 - 2.2.1 F54
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 2.1.1 due to using only pointing-device-specific event handlers (including gesture) for a function. |
+| **Checks For**       | Mouse only event handlers. |
+
+### WCAG_2.0-F55 - 2.1.1, 2.4.7, 3.2.1 F55
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criteria 2.1.1, 2.4.7, and 3.2.1 due to using script to remove focus when focus is received. |
+| **Checks For**       | JavaScript _this.blur_ function. |
+
+### WCAG_2.0-F58 - 2.2.1 F58
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 2.2.1 due to using server-side techniques to automatically redirect pages after a time-out. |
+| **Checks For**       | HTTP header for a “refresh” field with a time out greater than zero. |
+
+### WCAG_2.0-F65 - 1.1.1 F65
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 1.1.1 due to omitting the _alt_ attribute on _img_ elements, _area_ elements, and _input_ elements of type “image”. |
+| **Checks For**       | _alt_ attribute on `<img>`, `<area>` and `<input type=“image”>` tags. |
+
+### WCAG_2.0-F66 – 3.2.3 F66
+| | |
+|----------------|---------------|
+| **Description**  | Failure of Success Criterion 3.2.3 due to presenting navigation links in a different relative order on different pages. |
+| **Checks For**       | The relative order of navigation links of all pages. The order of the navigation links on a site’s entry page is used as the expected relative order. |
+| **Does Not Check**   | If there are multiple site navigation links with the same anchor text. These links are not checked. |
