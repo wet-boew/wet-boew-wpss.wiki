@@ -1,59 +1,117 @@
 ## Contents
+
 ABOUT THE PWGSC WPSS VALIDATION TOOL
+
 Limitations
+
 Risks
+
 WEB DOCUMENT LIST
+
 Web Site Crawler
+
 Password Protected Applications
+
 Web Server Password Protection
+
 MARKUP VALIDATION
+
 HTML/XHTML
+
 Cascading Style Sheets
+
 JavaScript
+
 Robots.txt
+
 LINK CHECKING
+
 Broken Links
+
 Cross Language Links
+
 Redirected Links
+
 Bad Network Scope Links
+
 Broken Anchors
+
 Firewall Blocked Links
+
 IPV4 Links
+
 METADATA CHECKING
+
 Metadata Checking Profiles
+
 Required Metadata Tags
+
 Required Metadata Content
+
 Metadata Content and Format
+
 Date Values
+
 Language Code
+
 Subject Value
+
 Email Address
+
 Scheme
+
 PDF File Properties
+
 ACCESSIBILITY CHECKING
+
 Accessibility Checking Profiles
+
 WCAG 2.0
+
 WCAG 2.0 Techniques Reported Under Other Techniques
+
 LAYOUT AND DESIGN CHECKING
+
 Layout and Design Checking Profiles
+
 PWGSC SWU – Standard on Web Usability Layout and Design test cases
+
 WEB ANALYTICS
+
 Web Analytics Profiles
+
 TBS Web Analytics – Standard on Privacy and Web Analytics test cases
+
 WEB INTEROPERABILITY
+
 Web Interoperability Profiles
+
 SWI – Standard on Web Interoperability test cases
+
 CONTENT CHECKING
+
 Content Checking Profiles
+
 PWGSC SWU – PWGSC Standard on Web Usability Content Check Test Cases
+
 HTML DOCUMENT FEATURES
+
 HTML Features Profiles
+
 ALL – All HTML Features
+
 CONTENT REPORTS
+
 Image Details Report
+
 Sample report
+
 Heading Outline Report
+
 Sample Report
+
+
+***
 
 ## About the PWGSC WPSS Validation Tool
 
@@ -103,7 +161,7 @@ Web applications typically have a login or authentication page that limits many 
 - prompt the user for credentials.
 - submit the form to accomplish application login.
 
-Once these steps are complete, the Validation Tool can proceed with crawling for Web documents behind the login. This ensures a more complete site/application analysis. See the PWGSC WPSS Validation Tool User Guide for more information.
+Once these steps are complete, the Validation Tool can proceed with crawling for Web documents behind the login. This ensures a more complete site/application analysis. See the [_PWGSC WPSS Validation Tool User Guide_](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide) for more information.
 
 ### Web Server Password Protection
 A Web server can be configured to password protect portions of a site. When a user tries to access a protected portion, the Web server returns an “HTTP 401 (Unauthorized)” message. Web browsers prompt the user for credentials to retrieve the Web document. When the Validation Tool receives this message, it can also prompt the user for credentials to retrieve the document. 
@@ -148,7 +206,7 @@ For example, ```<script src="/source/scripts/pe-ap.js" type="text/javascript"></
 The Validation Tool does not validate inline JavaScript in HTML content that uses the ```<script>``` tag. This content may not conform to proper JavaScript syntax due to the way browsers read and interpret inline scripts.
 
 ### Robots.txt
-All robots.txt files found at the root of a web server domain, for example, http://<domain name>/robots.txt, is validated using the PWGSC Robots.txt validator. Any robots.txt file that exists somewhere other than the top level is not validated as it would not be a valid location for a robots.txt file.
+All robots.txt files found at the root of a web server domain, for example, `http://<domain name>/robots.txt`, is validated using the PWGSC Robots.txt validator. Any robots.txt file that exists somewhere other than the top level is not validated as it would not be a valid location for a robots.txt file.
 
 ## Link Checking
 The Link Checker module of the WPSS Validation Tool performs a number of link violation checks in addition to the standard broken link check. These checks include:
@@ -245,7 +303,7 @@ The Validation Tool uses a profile to check for the required metadata tags or PD
 
 The PDF file property profiles used are:
 
-- PWGSC –PWGSC properties (Title)
+- PWGSC – PWGSC properties (Title)
 - None – No properties required.
 
 ### Required Metadata Tags
@@ -452,7 +510,7 @@ This profile contains WCAG 2.0 test cases.
 | | |
 |----------------|---------------|
 | **Description**  | Failure of Success Criterion 2.2.1 and 2.2.4 due to using meta redirect with a time limit.|
-| **Checks For**       | `<meta http-equiv=”refresh”>` with a timeout and a URL|
+| **Checks For**       | `<meta http-equiv=”refresh”>` with a timeout and a URL.|
 
 ### WCAG_2.0-F41 - 2.2.1, 2.2.4, 3.2.5 F41
 | | |
@@ -821,7 +879,7 @@ This profile contains WCAG 2.0 test cases.
 |----------------|---------------|
 | **Description**  | Using the _title_ attribute to identify form controls when the label element cannot be used.|
 ||Form controls that do not have a label or title are reported as failures of H91.|
-| **Checks For**       |  If a _title _attribute is present, it has content.|
+| **Checks For**       |  If a _title_ attribute is present, it has content.|
 
 
 ### WCAG_2.0-H67 - 1.1.1 H67
@@ -958,41 +1016,518 @@ This profile contains WCAG 2.0 test cases.
 WCAG techniques are separated into general techniques and technology specific techniques, such as HTML and CSS. In the event that there are multiple techniques that may apply, the WPSS Validation Tool reports failures under only one technique. Additionally, there are a number of WCAG 2.0 techniques that have duplicate tests. WPSS Validation Tool reports failures under only one technique.
 
 The list of techniques below are not reported by this tool.
-C12: Using percent for font sizes
+
+#### C12: Using percent for font sizes
 Failures are reported under technique G142: Using a technology that has commonly available user agents that support zoom.
-C13: Using named font sizes
+
+#### C13: Using named font sizes
 Failures are reported under technique G142: Using a technology that has commonly available user agents that support zoom.
-C14: Using em units for font sizes
+
+#### C14: Using em units for font sizes
 Failures are reported under technique G142: Using a technology that has commonly available user agents that support zoom.
-F62: Failure of Success Criterion 1.3.1 and 4.1.1 due to insufficient information in DOM to determine specific relationships in XML
+
+#### F62: Failure of Success Criterion 1.3.1 and 4.1.1 due to insufficient information in DOM to determine specific relationships in XML
 Failures are reported under technique F77: Failure of Success Criterion 4.1.1 due to duplicate values of type ID.
-F70: Failure of Success Criterion 4.1.1 due to incorrect use of start and end tags or attribute markup
+
+#### F70: Failure of Success Criterion 4.1.1 due to incorrect use of start and end tags or attribute markup
 Failures are reported under technique G134: Validating Web pages.
-F80: Failure of Success Criterion 1.4.4 when text-based form controls do not resize when visually rendered text is resized up to 200%
+
+#### F80: Failure of Success Criterion 1.4.4 when text-based form controls do not resize when visually rendered text is resized up to 200%
 Failures are reported under technique C28: Specifying the size of text containers using em units.
-F86: Failure of Success Criterion 4.1.2 due to not providing names for each part of a multi-part form field, such as a US telephone number
+
+#### F86: Failure of Success Criterion 4.1.2 due to not providing names for each part of a multi-part form field, such as a US telephone number
 Failures are reported under technique H44: Using label elements to associate text labels with form controls.
-F89: Failure of Success Criteria 2.4.4, 2.4.9 and 4.1.2 due to using null alt on an image where the image is the only content in a link
+
+#### F89: Failure of Success Criteria 2.4.4, 2.4.9 and 4.1.2 due to using null alt on an image where the image is the only content in a link
 Failures are reported under techniques:
 
-•	H30: Providing link text that describes the purpose of a link for anchor elements.
-•	H91: Using HTML form controls and links.
-G80: Providing a submit button to initiate a change of context
+- H30: Providing link text that describes the purpose of a link for anchor elements.
+- H91: Using HTML form controls and links.
+
+#### G80: Providing a submit button to initiate a change of context
 Failures are reported under technique H32: Providing submit buttons.
-G88: Providing descriptive titles for Web pages
+
+#### G88: Providing descriptive titles for Web pages
 Failures are reported under techniques:
 
-•	H25: Providing a title using the title element.
-•	PDF18: Specifying the document title using the Title entry in the document information dictionary of a PDF document.
-G90: Providing keyboard-triggered event handlers
+- H25: Providing a title using the title element.
+- PDF18: Specifying the document title using the Title entry in the document information dictionary of a PDF document.
+
+#### G90: Providing keyboard-triggered event handlers
 Failures are reported under technique SCR20: Using both keyboard and other device-specific functions.
-G162: Positioning labels to maximize predictability of relationships
-Failures are reported under technique H44: Using label elements to associate text labels with form controls.
-G192: Fully conforming to specifications
+
+#### G162: Positioning labels to maximize predictability of relationships
+Failures are reported under technique H44: Using label elements to associate text labels with form controls
+
+#### G192: Fully conforming to specifications
 Failures are reported under technique G134: Validating Web pages.
-H75: Ensuring that Web pages are well-formed
+
+#### H75: Ensuring that Web pages are well-formed
 Failures are reported under technique G134: Validating Web pages.
-H93: Ensuring that id attributes are unique on a Web page
-Failures are reported under technique F77: Failure of Success Criterion 4.1.1 due to duplicate values of type ID
-SCR2: Using redundant keyboard and mouse event handlers
+
+#### H93: Ensuring that id attributes are unique on a Web page
+Failures are reported under technique F77: Failure of Success Criterion 4.1.1 due to duplicate values of type ID.
+
+#### SCR2: Using redundant keyboard and mouse event handlers
 Failures are reported under technique SCR20: Using both keyboard and other device-specific functions.
+
+## Layout and Design Checking
+The Layout and Design checking module of the WPSS Validation Tool performs a number of checks on the structure, layout and design of Web pages. The Validation Tool use a profile of test cases to determine which checks to perform and report on. 
+
+### Layout and Design Checking Profiles
+The WPSS Validation Tool uses a profile to specify the list of test cases to check and report on. 
+The profiles are:
+
+- SWU – Standard on Web Usability layout and design test cases.
+- CLF 2.0 – CLF 2.0 layout and design test cases.
+- None – No layout and design checking.
+
+The list of test cases in each profile is outlined in the following pages. 
+
+### SWU – Standard on Web Usability Layout and Design test cases
+This profile contains test cases for the Standard on Web Usability.
+
+### SWU_TEMPLATE
+| | |
+|----------------|---------------|
+| **Description**  | Template markers.|
+| **Checks For**       | All of the required page sections and subsections are found in web pages. The checks are done by looking for id, CSS class or role values on HTML tags. It also checks for required skip links (skip to content) in the page header. Web pages are expected to be implemented using the GC Web Usability theme of the Web Experience Toolkit (WET) templates.|
+||**Content Pages** - Checks for GC navigation bar, Site banner, Content area, Date modified Site footer and Government of Canada footer.|
+|| **Splash Pages** - Checks for Header (Federal Identity Program image), Site titles (left and right), Language links and Terms and conditions footer.|
+||**Server Message Pages** - Checks for Header (Federal Identity Program image), Site titles (left and right), Language links, Decoration bar (bar above Terms and conditions) and Terms and conditions footer.|
+
+### SWU_6.1.5
+| | |
+|----------------|---------------|
+| **Description**  | Archived Web page notice.|
+| **Checks For**       | All required archive markers on archived pages. A page is deemed archived if it has half of the markers.|
+||Page <title> begins with the word “ARCHIVED” or “ARCHIVÉE”.|
+||The description metadata item begins with the word “ARCHIVED” or “ARCHIVÉE”.|
+||A content area `<h1>` heading begins with the word “ARCHIVED” or “ARCHIVÉE”.|
+||A content area `<h2>` heading begins with the words “Archived Content” or “Information archivée dans le Web”.|
+
+
+### SWU_E2.1
+| | |
+|----------------|---------------|
+| **Description**  | Displays the favicon prescribed by the Federal Identity Program.|
+| **Checks For**       | That Web pages specify a favicon using a link tag in the page `<head>` section `<link rel=”shortcut icon” href=”fip-pcim/images/favicon.ico” />`|
+||There is at most one favicon specified.|
+||The _href_ is not a broken link and references an image file.|
+| **Does Not Check**   | That the favicon image is one prescribed by the Federal Identity Program.|
+
+### SWU_E2.2.2
+| | |
+|----------------|---------------|
+| **Description**  | Content pages, Federal Identity Program signature.|
+| **Checks For**       | An image is present in the GC Navigation bar section.|
+||The image alt text is “Government of Canada” on English pages and “Gouvernement du Canada” on French pages.|
+| **Does Not Check**   | The location or size of the image.|
+||That the image is one prescribed by the Federal Identity Program.|
+
+### SWU_E2.2.3
+| | |
+|----------------|---------------|
+| **Description**  | Canada Wordmark|
+| **Checks For**       | An image is present in the Site banner bar section.|
+||That the image alt text is “Symbol of the Government of Canada” on English pages and “Symbole du gouvernement du Canada” on French pages.|
+| **Does Not Check**   | The location or size of the image.|
+||That the image is one prescribed by the Federal Identity Program.|
+
+### SWU_E2.2.4
+| | |
+|----------------|---------------|
+| **Description**  | Content pages, Official language selection link.|
+| **Checks For**       | An optional language link in Government of Canada Navigation bar section. If there are more than the mandatory links, the first link after the mandatory links is expected to be the language link.|
+||The link text is “Français” on English pages and “English” on French pages.|
+| **Does Not Check**   | That the link is to the alternate language version of the document.|
+
+### SWU_E2.2.5
+| | |
+|----------------|---------------|
+| **Description**  | Content pages, Header|
+| **Checks For**       | The required Government of Canada Navigation bar links exist with the correct anchor text and _href_ values.|
+||There are no more links in the Government of Canada Navigation bar than the required links plus the language link.|
+||There is only one input field for the Search form.|
+||The search text input field has a default.|
+||The search text input field default size is 27 characters.|
+||There is only one button in the Search form.|
+||The label on the Search form button is “Search” on English pages and “Recherche” on French pages.|
+||A single link in the Site Banner, the site title link.|
+||If there are Breadcrumb links, the anchor text of the first link is “Home” on English pages and “Accueil” on French pages.|
+||If there is a Home Breadcrumb link, the href value matches the href value of the site title link.|
+||Links in the breadcrumb section appear in `<li>` tags.|
+||All links in the site navigation section are text only links (no image links).|
+||The site navigation links are the same (anchor text and href) on all pages.|
+| **Does Not Check**   | That the link in the site banner links to the home page.|
+||The location or size of the header elements.|
+
+
+### SWU_E2.2.6
+| | |
+|----------------|---------------|
+| **Description**  | Content pages, Body|
+| **Checks For**       | A definition list (dl) exists for the date modified subsection.|
+||The date modified label appears in a dt tag with one of the following values:|
+||   •	Date modified:(on English pages)|
+||   •	Version: (on English pages)|
+||   •	Date de modification: (on French pages)|
+||   •	Version: (on French pages)|
+||There is only one date modified label.|
+||The date modified value appears in add tag and that it is not an empty string.|
+||If the date modified value is a date item (label is “Date modified:” or “Date de modification :”), is it a well formed date (YYYY-MM-DD).|
+||There is only one date modified value.|
+||If the date modified value is a date item (label is “Date modified:” or “Date de modification :”), see if the value matches the **dcterms.modified** metadata item.|
+| **Does Not Check**   | The location or size of the body elements.|
+
+
+### SWU_E2.2.7
+| | |
+|----------------|---------------|
+| **Description**  | Content pages, Footer|
+| **Checks For**       | “Terms and Conditions” (“Avis”) and “Transparency” (“Transparence”) links.|
+||Required site footer links, for example, “About us”, “À propos de nous”.|
+||Required site footer link “Contact us”, “Contactez-nous” somewhere in the site footer links area.|
+||All links in the site footer section are text only links (no image links).|
+||The site footer links are the same (anchor text and _href_) on all pages.|
+||The required GC Footer links exist with the correct anchor text and _href_ values.|
+||There are no more links in the GC footer than the required links.|
+| **Does Not Check**   | The location or size of the footer elements.|
+||For optional site footer links.|
+||The presentation aspects of links, for example, bold.|
+||_href_ values of site footer links.|
+
+### SWU_E2.4
+| | |
+|----------------|---------------|
+| **Description**  | Splash pages|
+| **Checks For**       | A Federal Identity Program image is present in the header section.|
+||The image _alt_ text is “Government of Canada / Gouvernement du Canada” on splash pages with the “English” language button to the left “Gouvernement du Canada / Government of Canada” on splash pages with the “Français” language button to the left.|
+||A left and right site title.|
+||The site titles are not empty strings.|
+||There are “English” and “Français” language links.|
+||An image (wordmark) is present in the language selection section.|
+||The image _alt_ text is “Symbol of the Government of Canada / Symbole du gouvernement du Canada” on splash pages with the English language button to the left “Symbole du gouvernement du Canada / Symbol of the Government of Canada” on splash pages with the Français language button to the left.|
+||There are “Terms and Conditions” and “Avis” links.|
+||The order of the links matches the order of the language links.|
+| **Does Not Check**   | The location or size of the splash page elements.|
+||That the language links reference the home pages.|
+
+
+### SWU_E2.5
+| | |
+|----------------|---------------|
+| **Description**  | Server message pages|
+| **Checks For**       | A Federal Identity Program image is present in the header section.|
+||Checks that the image _alt_ text is “Government of Canada / Gouvernement du Canada” on bilingual server pages with the English site title to the left “Gouvernement du Canada / Government of Canada” on bilingual server pages with the French site title to the left.|
+||“Government of Canada” on English server pages.|
+||“Gouvernement du Canada” on French server pages.|
+||An image (wordmark) is present in the header section.|
+||Checks that the image _alt_ text is “Symbol of the Government of Canada / Symbole du gouvernement du Canada” on bilingual server pages with the English site title to the left “Symbole du gouvernement du Canada / Symbol of the Government of Canada” on bilingual server pages with the French site title to the left.|
+||“Symbol of the Government of Canada” on English server pages.|
+||“Symbole du gouvernement du Canada” on French server pages.|
+||A left and optional right site title.|
+||The site titles are not empty strings.|
+||The site titles are links.|
+| **Does Not Check**   | The location or size of the server message page elements.|
+||That the site title links reference the home pages.|
+||The _href_ values of links.|
+
+
+## Web Analytics
+The Web analytics checking module of the WPSS Validation Tool performs a number of checks on the encoding of Web pages. The Validation Tool uses a profile of test cases to determine which checks to perform and report on.
+ 	
+## Web Analytics Profiles
+The WPSS Validation Tool uses a profile to specify the list of test cases to check and report on. 
+The profiles referred to are:
+
+- TBS Web Analytics – Standard on Privacy and Web Analytics test cases.
+- None – no web analytics checking
+
+A list of test cases is outlined in the following pages. 
+
+### TBS Web Analytics – Standard on Privacy and Web Analytics test cases 
+
+This profile contains test cases for the Standard on Privacy and Web Analytics.
+
+### WA_ID
+| | |
+|----------------|---------------|
+| **Description**  | Web Analytics De-Identification|
+| **Checks For**       | The use of the anonymize IP feature of Google web analytics on Web pages that use Google web analytics.|
+| **Does Not Check**   | Other web analytics packages.|
+
+
+## Web Interoperability
+The Web interoperability checking module of the WPSS Validation Tool performs a number of checks on the structure, encoding and presentation of Web pages and Web feeds. The Validation Tool uses a profile of test cases to determine which checks to perform and report on.
+ 	
+## Web Interoperability Profiles
+The Validation Tool uses a profile to specify the list of test cases to check and report on. 
+The profiles referred to are:
+
+- SWI – Standard on Web Interoperability test cases.
+- None – no interoperability checking
+
+A list of test cases is outlined in the following pages.
+ 
+### SWI – Standard on Web Interoperability test cases
+ 
+This profile contains test cases for the Standard on Web Interoperability.
+
+### SWI_B
+| | |
+|----------------|---------------|
+| **Description**  | Web Feed Requirements|
+| **Checks For**       | A Web site’s news feeds are created according to the Atom standard.|
+||There is an Atom news feed available on the Web site for all non Atom (RSS) news feeds. Atom and RSS feeds match if they have the same title.|
+||The _xml:lang_ attribute declares the language of a feed.|
+||Atom feeds contain all required tags to structure and describe Web feed entities.|
+||The Atom feed’s ‘self’ link (`<link rel=“self”>`) links to the web feed.|
+||The Atom feed’s `<id>` value is unique.|
+||If the following tags `<author>`, `<id>`, `<name>`, `<published>`, `<title>`, `<updated>`, `<uri>` are present, that they contain content.|
+||The format of the Atom tag’s `<published>` and `<updated>` content is a valid date.|
+||Atom entries for a <link> tag. If the <link> references the HTML version of the entry, the entry attributes match these HTML document’s metadata values.|
+||•	`<title>` matches **dcterms.title**|
+||•	`<updated>` matches **dcterms.modified**|
+||•	`<published>` matches **dcterms.issued**|
+||•	`<author> <name>` matches **dcterms.creator**|
+||The Atom entries `<id>` values are unique within a web feed.|
+||All `<uri>` values are URLs.|
+| **Does Not Check**   | That the feeds contain frequently updated content.|
+||That the `<uri>` value is the URL of primary departmental Web site.|
+
+
+### SWI_C
+| | |
+|----------------|---------------|
+| **Description**  | Character Encoding Requirements|
+| **Checks For**       | UTF-8 is used for encoding of HTML Web pages and Web feeds.|
+
+
+### SWI_D
+| | |
+|----------------|---------------|
+| **Description**  | Mark-up Language Requirements|
+| **Checks For**       | Checks that HTML5 is used for encoding HTML Web pages.|
+||Checks that a _rel_ attribute appears in `<link>` tags.|
+||Checks that any _rel_ attribute contains a valid value for `<a>`, `<area>` and `<link>` tags.|
+||Checks that `<link>` tags that reference CSS files have the value “stylesheet” in the _rel_ attribute.|
+||Checks that `<a>` or `<area>` tags that reference documents of the current site do not have the value “external” in the _rel_ attribute.|
+||Checks that `<a>` or `<area>` tags that reference non text/html (e.g. PDF) documents in the same domain, with the same title, the value “alternate” in the _rel_ attribute.|
+| **Does Not Check**   | That specific HTML5 semantic properties are used where applicable.|
+||That HTML5 link types are used where applicable.|
+||That links to CSS files outside the current site have the value external in the rel attribute.|
+||Any other _rel_ attribute values.|
+
+The list of valid rel attribute values is taken from the following sources
+
+- http://www.w3.org/TR/2011/WD-html5-20110525/links.html#linkTypes
+- http://microformats.org/wiki/existing-rel-values#HTML5_link_type_extensions
+
+### SWI_E
+| | |
+|----------------|---------------|
+| **Description**  | HTML data requirements|
+| **Checks For**       | Checks that RDFa Lite syntax is used.|
+||Checks that schema.org is the primary vocabulary.|
+| **Does Not Check**   | Properties or values.|
+
+
+## Departmental Tests Checking
+This module of the WPSS Validation Tool performs a number of departmental specific tests on Web documents. A profile of test cases is used to determine which checks to perform and report on.
+
+### Departmental Check Profiles
+The Validation Tool uses a profile to specify the list of test cases to check and report on. The list of available Departmental Check profiles is:
+
+- PWGSC SWU – test cases for 
+- Common – common test cases.
+
+Below is the list of test cases in each profile.
+ 
+### PWGSC SWU – PWGSC Standard on Web Usability Departmental Check Test Cases
+
+### CONTENT_URL_LANGUAGE – URL language matches content language
+Checks that language of the URL matches the language of the content. The URL language is determined from the page address by:
+
+- One of the folder names is a language (english) or a three-letter ISO 639-2/T language code (eng).
+- The file name is terminated by a three-letter ISO 639-2/T language code (-eng as in **menu-eng.html**).
+- The three-letter ISO 639-2/T language code is a parameter or variable in the query string (index.cfm?lang=eng)
+
+The language of the content is determined by analyzing the text of the Web document using a text categorization tool.
+
+### DUPLICATE_HEADINGS
+
+Check for duplicate headings within a document. A heading is duplicate if:
+
+- It has the same text as one of its parents (a `<h2>` having the same text as its `<h1>`).
+- It has the same text as one of its peers (two `<h2>` having the same text under the same `<h1>`).
+
+### DUPLICATE_TITLES
+Checks for multiple documents of the same format, for example HTML, with the same title. Documents of different formats, such as HTML and PDF, can have the same title.
+
+### HTML_PDF_TITLE
+Checks that the title of an HTML document and its corresponding PDF format version, if one exists, have the same title. An HTML and PDF document are deemed to be different formats of the same document if their URL is identical with the exception of the file name suffix. 
+
+For example, **document-eng.html** and **document-eng.pdf**.
+
+### LANGUAGE_HEADINGS
+Checks that the number of headings match in documents that are available in multiple languages. For example, **document-eng.html** and **document-fra.html**.
+
+Checks that the heading levels (<h1>, <h2> …) match in documents that are available in multiple languages.
+
+### TITLE_DC_TITLE_MATCH
+Checks that the <title> and the dc.title metadata content match.
+
+
+### TP_PW_H
+| | |
+|----------------|---------------|
+| **Description**  | Heading Structure |
+| **Checks For**       | Headings are properly nested. For example, `<h1>` followed by `<h2>`, `<h2>` followed by `<h2>` or `<h3>`, `<h3>` followed by `<h3>` or `<h4>` and so on.|
+||There is at most one `<h1>` in the content section.|
+
+
+### TP_PW_MAILTO
+| | |
+|----------------|---------------|
+| **Description**  | Invalid e-mail address in anchor in _mailto_ link.|
+| **Checks For**       | The anchor text in a _mailto:_ link matches the address in the _mailto:_ attribute and verifies that the address is well formed.|
+| **Does Not Check**   | That the e-mail address is a valid address.|
+
+
+### TP_PW_TECH
+| | |
+|----------------|---------------|
+| **Description**  | Baseline Technologies|
+| **Checks For**       | If <frame>s are used that the DOCTYPE is ‘Frameset”.|
+||If XHTML is used, that the version is 1.0 or later.|
+||If HTML is used, that the version is 5.0 or later. |
+
+
+### TP_PW_TEMPLATE
+| | |
+|----------------|---------------|
+| **Description**  | Template integrity|
+| **Checks For**       | All references to template files (images, CSS, JavaScript) are to the same web server.|
+||A manifest file in the template files directory on the web server.|
+||All files listed in the manifest exist on the server with the correct checksum, that is, they have not been modified. |
+||HTML web page supporting files (CSS, JavaScript) are from the template files.| 
+||The template package version is not out of date.|
+| **Does Not Check**   | If there are extra files in the template directory on the web server.|
+
+
+### TP_PW_URL
+| | |
+|----------------|---------------|
+| **Description**  | Page addresses|
+| **Checks For**       | Any language specification in the URL follows the guideline.|
+|If the language is specified in multiple places, the language is consistent.|
+|The URL language is determined from the page address as:|
+||• One of the folder names is a language (English) or a three-letter ISO 639-2/T language code (eng).|
+||• The file name is terminated by a three-letter ISO 639-2/T language code (-eng as in **menu-eng.html**).|
+||• The three-letter ISO 639-2/T language code is a parameter or variable in one of the first three parameter/variable pairs of the query string (index.cfm?lang=eng).|
+
+## HTML Document features
+The HTML document features module of the WPSS Validation Tool reports which HTML documents contain certain HTML features, such as forms or tables. A profile is used to determine which features to report on. 
+
+### HTML Features Profiles
+The tool uses a profile to specify the list of features to report on. The list of available HTML Features profiles is:
+
+- All –all HTML Features.
+
+### ALL – All HTML Features
+
+### HTML Tags
+
+Pages that contain the following HTML tags or tag attributes are reported.
+
+| | |||
+|----------------|---------------|-------------|------------|
+|`<applet>`|`<onchange>`|`<onload>`|`<onselect>`|
+|`<embed>`|`<onclick>`|`<onmousedown>`|`<onsubmit>`|
+|`<form>`|`<ondbclick>`|`<onmousemove>`|`<onunload>`|
+|`<frame>`|`<onfocus>`|`<onmouseout>`|`<pre>`|
+|`<ismap>`|`<onkeydown>`|`<onmouseover>`|`<table>`|
+|`<object>`|`<onkeypress>`|`<onmouseup>`|`<tabindex>`|
+|`<onblur>`|`<onkeyup>`|`<onreset>`|`<usemap>`|			
+			
+			
+### Non-HTML References
+Pages that contain references to the following non-HTML document types, such as links are reported.
+
+- Flash 
+- Multimedia (video or audio)
+- Non-HTML (PDF, MS Word, text)
+
+### Other Features
+Pages that contain any of the following features are reported.
+
+- Links that open new or popup windows (target=”_blank”).
+- Documents marked as Archived on the Web.
+
+## Content Reports
+A number of content reports are generated by the WPSS Validation Tool that help the user perform content related tests. These reports are in HTML format and are generated by going to **File > Save As** from the WPSS Validation Tool Results Window. The report types and details are outlined below.
+
+## Image Details Report
+The Image Details report provides information for all images referenced by all documents analysed by the Validation Tool, either through a site crawl or list of URLs. The report file name has a **_img.html** suffix. It is stored in the same folder as the other results reports. 
+
+The report consists of a sorted list of images with the following details:
+
+- The complete URL of the image file.
+- The image itself. The report includes an `<img>` tag to display the image.
+- A table that provides:
+  - The language of the image context; whether it is located on an English or French page.
+  - The _alt_ attribute value.
+  - The _title_ attribute value.
+  - A list of URLs that reference the image file.
+
+### Sample report
+The following is a sampling of an image details report.
+
+http://webdev02.tpsgc-pwgsc.gc.ca/clf20/images/lffl.gif
+
+ ![Leaf logo](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/leaf.gif)
+
+|lang	|alt	|title	|URLs that contain the image|
+|-------|------|-----|--------------------|
+|eng	|“”    |“”   |* http://webdev02.tpsgc-pwgsc.gc.ca/comm/cn-cu-eng.html|
+|||| * http://webdev02.tpsgc-pwgsc.gc.ca/comm/index-eng.html|
+|||| * http://webdev02.tpsgc-pwgsc.gc.ca/comm/services-eng.html|
+|fra	|“”	|“”|* http://webdev02.tpsgc-pwgsc.gc.ca/comm/cn-cu-fra.html|
+|||| * http://webdev02.tpsgc-pwgsc.gc.ca/comm/index-fra.html|
+|||| * http://webdev02.tpsgc-pwgsc.gc.ca/comm/services-fra.html|
+
+
+http://webdev02.tpsgc-pwgsc.gc.ca/clf20/images/sig-eng.gif
+
+![PWGSC Banner](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/sig-eng.gif)
+
+
+|lang	|alt	|title	|URLs that contain the image|
+|-------|------|-----|--------------------|
+|eng	|“Public Works and Government Services Canada”    |“”   |* http://webdev02.tpsgc-pwgsc.gc.ca/comm/cn-cu-eng.html|
+||||* http://webdev02.tpsgc-pwgsc.gc.ca/comm/index-eng.html|
+|||| * http://webdev02.tpsgc-pwgsc.gc.ca/comm/services-eng.html
+
+### Heading Outline Report
+The Heading Outline report provides a list of all the headings found within the content area of all the documents analysed by the Validation Tool, either through a site crawl or a list of URLs. The report file name has a **_h.html** suffix. It is stored in the same folder as the other results reports.
+
+The report consists of a sorted list of document URLs with the following details.
+
+- The complete URL of the document.
+- The `<title>` of the document.
+- A list of all headings and heading level in the content area.
+
+### Sample Report
+The following is a sampling of a heading outline report.
+
+http://webdev02.tpsgc-pwgsc.gc.ca/comm/cn-cu-eng.html
+
+Title ="Contact Us - PWGSC"
+
+ * H1: Contact Us
+ * H2: General Inquiries
+ * H3: Mail
+ * H3: E-mail
+ * H3: Form
+ * H2: Privacy Notice Statement
