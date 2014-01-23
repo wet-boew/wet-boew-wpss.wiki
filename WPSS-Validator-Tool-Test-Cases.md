@@ -1,114 +1,114 @@
 ## Contents
 
-ABOUT THE PWGSC WPSS VALIDATION TOOL
+[About the PWGSC WPSS Validation Tool](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#about-the-pwgsc-wpss-validation-tool)
 
-Limitations
+[Limitations](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#limitations)
 
-Risks
+[Risks](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#risks)
 
-WEB DOCUMENT LIST
+[Web Document List](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-document-list)
 
-Web Site Crawler
+[Web Site Crawler](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-site-crawler)
 
-Password Protected Applications
+[Password Protected Applications](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#password-protected-applications)
 
-Web Server Password Protection
+[Web Server Password Protection](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-server-password-protection)
 
-MARKUP VALIDATION
+[Markup Validation](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#markup-validation)
 
-HTML/XHTML
+[HTML/XHTML](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#htmlxhtml)
 
-Cascading Style Sheets
+[Cascading Style Sheets](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#cascading-style-sheets)
 
-JavaScript
+[JavaScript](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#javascript)
 
-Robots.txt
+[Robots.txt](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#robotstxt)
 
-LINK CHECKING
+[Link Checking](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#link-checking)
 
-Broken Links
+[Broken Links](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#broken-links)
 
-Cross Language Links
+[Cross Language Links](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#cross-language-links)
 
-Redirected Links
+[Redirected Links](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#redirected-links)
 
-Bad Network Scope Links
+[Bad Network Scope Links](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#bad-network-scope-links)
 
-Broken Anchors
+[Broken Anchors](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#broken-anchors)
 
-Firewall Blocked Links
+[Firewall Blocked Links](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#firewall-blocked-links)
 
-IPV4 Links
+[IPV4 Links](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#ipv4-links)
 
-METADATA CHECKING
+[Metadata Checking](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#metadata-checking)
 
-Metadata Checking Profiles
+[Metadata Checking Profiles](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#metadata-checking-profiles)
 
-Required Metadata Tags
+[Required Metadata Tags](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#required-metadata-tags)
 
-Required Metadata Content
+[Required Metadata Content](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#required-metadata-content)
 
-Metadata Content and Format
+[Metadata Content and Format](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#metadata-content-and-format)
 
-Date Values
+[Date Values](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#date-values)
 
-Language Code
+[Language Code](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#language-code)
 
-Subject Value
+[Subject Value](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#subject-value)
 
-Email Address
+[Email Address](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#email-address)
 
-Scheme
+[Scheme](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#scheme)
 
-PDF File Properties
+[PDF File Properties](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#pdf-file-properties)
 
-ACCESSIBILITY CHECKING
+[Accessibility Checking](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#accessibility-checking)
 
-Accessibility Checking Profiles
+[Accessibility Checking Profiles](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#accessibility-checking-profiles)
 
-WCAG 2.0
+[WCAG 2.0](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#wcag20)
 
-WCAG 2.0 Techniques Reported Under Other Techniques
+[WCAG 2.0 Techniques Reported Under Other Techniques](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#wcag20-techniques-reported-under-other-techniques)
 
-LAYOUT AND DESIGN CHECKING
+[Layout and Design Checking](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#layout-and-design-checking)
 
-Layout and Design Checking Profiles
+[Layout and Design Checking Profiles](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#layout-and-design-checking-profiles)
 
-PWGSC SWU – Standard on Web Usability Layout and Design test cases
+[SWU – Standard on Web Usability Layout and Design test cases](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#swu--standard-on-web-usability-layout-and-design-test-cases)
 
-WEB ANALYTICS
+[Web Analytics](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-analytics)
 
-Web Analytics Profiles
+[Web Analytics Profiles](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-analytics-profiles)
 
-TBS Web Analytics – Standard on Privacy and Web Analytics test cases
+[TBS Web Analytics – Standard on Privacy and Web Analytics test cases](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#tbs-web-analytics--standard-on-privacy-and-web-analytics-test-cases)
 
-WEB INTEROPERABILITY
+[Web Interoperability](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-interoperability)
 
-Web Interoperability Profiles
+[Web Interoperability Profiles](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-interoperability-profiles)
 
-SWI – Standard on Web Interoperability test cases
+[SWI – Standard on Web Interoperability test cases](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#swi--standard-on-web-interoperability-test-cases)
 
-CONTENT CHECKING
+[Departmental Tests Checking](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#departmental-tests-checking)
 
-Content Checking Profiles
+[Departmental Check Profiles](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#departmental-check-profiles)
 
-PWGSC SWU – PWGSC Standard on Web Usability Content Check Test Cases
+[PWGSC SWU – PWGSC Standard on Web Usability Departmental Check Test Cases](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#pwgsc-swu--pwgsc-standard-on-web-usability-departmental-check-test-cases)
 
-HTML DOCUMENT FEATURES
+[HTML Document Features](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#html-document-features)
 
-HTML Features Profiles
+[HTML Features Profiles](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#html-features-profiles)
 
-ALL – All HTML Features
+[ALL – All HTML Features](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#all--all-html-features)
 
-CONTENT REPORTS
+[Content reports](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#content-reports)
 
-Image Details Report
+[Image Details Report](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#image-details-report)
 
-Sample report
+[Sample report](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#sample-report)
 
-Heading Outline Report
+[Heading Outline Report](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#heading-outline-report)
 
-Sample Report
+[Sample Report](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#sample-report)
 
 
 ***
@@ -151,7 +151,7 @@ A Web site crawler module is included with the Validation Tool. It crawls a site
 
 The site directory URL is the URL of the top level directory or folder containing the site documents. The entry page address is the file name and URL arguments portion of the entry page. The crawler starts at the entry page and extracts any URL references from that page. These can be links, images or any other HTML tag containing a URL. If the URLs are references to other documents in the site, they are added to the set of URLs to analyze. They are in turn retrieved and analyzed for URL references. This process of retrieving and analyzing documents continues until either a the Validation Tool reaches the preset crawl limit, or there are no more URLs to analyze. After analyzing each document for URLs, the other analysis modules of the Validation Tool use that URL information.
 
-A URL is deemed to be part of the site being crawled if the URL matches the site directory URL pattern. If it does not match the pattern, it is assumed to be a document outside the site. This is true for all URL references except those related to JavaScript files and style sheets (CSS files). References to these file types that appear in either a ```<script>``` tag or a ```<link>``` tag are also considered to be part of the site. This is due to the nature in which these files affect the display and performance of the site.
+A URL is deemed to be part of the site being crawled if the URL matches the site directory URL pattern. If it does not match the pattern, it is assumed to be a document outside the site. This is true for all URL references except those related to JavaScript files and style sheets (CSS files). References to these file types that appear in either a `<script>` tag or a `<link>` tag are also considered to be part of the site. This is due to the nature in which these files affect the display and performance of the site.
  
 ### Password Protected Applications
 Web applications typically have a login or authentication page that limits many automated testing tools to only access Web pages outside the login. The Validation Tool has the capability to handle sites or application that employ a single login page with a form for entering credentials, and login pages to get at Web pages behind the login. By providing the Validation Tool with the URL of the login page, it will:
@@ -211,13 +211,13 @@ All robots.txt files found at the root of a web server domain, for example, `htt
 ## Link Checking
 The Link Checker module of the WPSS Validation Tool performs a number of link violation checks in addition to the standard broken link check. These checks include:
 
-- broken links
-- cross language links
-- redirected links
-- bad network scope links
-- broken anchors
-- firewall blocked links
-- IPV4 links.
+- [broken links](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#broken-links)
+- [cross language links](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#cross-language-links)
+- [redirected links](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#redirected-links)
+- [bad network scope links](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#bad-network-scope-links)
+- [broken anchors](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#broken-anchors)
+- [firewall blocked links](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#firewall-blocked-links)
+- [IPV4 links](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#ipv4-links).
 
 Link checking is applied to all URL references found in any tag. This includes, but is not limited to:
 
@@ -258,7 +258,7 @@ For example, a link from a French web page would look like:
 <a href="http://www.tpsgc-pwgsc.gc.ca/comm/index-eng.html" lang="en" xml:lang="en">English</a>
 ```
 
-The _lang _and _xml:lang_ attributes indicate the link references an English document, which is a different language than the main French document. If the Validation Tool cannot determine the language of either the source document or the target document, no cross language link violations are reported.
+The _lang_ and _xml:lang_ attributes indicate the link references an English document, which is a different language than the main French document. If the Validation Tool cannot determine the language of either the source document or the target document, no cross language link violations are reported.
 
 ### Redirected Links
 A redirected link is one in which the URL of a link is different from the final location of the document. The final URL may differ by the domain name and or the file name. Redirects may be used translate vanity domains into official domains or to direct users to new file names for documents. There is a risk that redirects may be removed on the target site resulting in broken links.
@@ -290,20 +290,20 @@ The metadata checking of the WPSS Validation Tool analyses metadata within HTML/
 - the content format where it must have a specific pattern. For example, date values.
  
 The metadata check also checks PDF documents for the presence of required file properties. Details on the PWGSC HTML/XHTML metadata tags and content is detailed at
-http://source.tpsgc-pwgsc.gc.ca/comm/web/w2/inter-meta-eng.html
+http://source.tpsgc-pwgsc.gc.ca/comm/web/w2/inter-meta-eng.html.
 
 ### Metadata Checking Profiles
 The Validation Tool uses a profile to check for the required metadata tags or PDF file properties. The profile specifies the metadata tag name or PDF file property name, whether or not they need content and the content type. The metadata profiles used are:
 
-- PWGSC SWU – Standard on Web Usability metadata tags
-- TBS SWU – Treasury Board Standard on Web Usability metadata tags
-- PWGSC – CLF 2.0 tags plus additional PWGSC tags
-- TBS CLF 2.0 – Treasury Board CLF 2.0 list of metadata tags
+- PWGSC SWU – Standard on Web Usability metadata tags,
+- TBS SWU – Treasury Board Standard on Web Usability metadata tags,
+- PWGSC – CLF 2.0 tags plus additional PWGSC tags,
+- TBS CLF 2.0 – Treasury Board CLF 2.0 list of metadata tags,
 - None – No metadata tags are required.
 
 The PDF file property profiles used are:
 
-- PWGSC – PWGSC properties (Title)
+- PWGSC – PWGSC properties (Title),
 - None – No properties required.
 
 ### Required Metadata Tags
@@ -684,7 +684,7 @@ This profile contains WCAG 2.0 test cases.
 |----------------|---------------|
 | **Description**  | Using labels, names, and text alternatives consistently for content that has the same functionality.|
 ||Links that are located within the content area of a page are only checked against other links in the same page. |
-||Links that are located in the navigation area of a page are checked against other navigation links in all pages|
+||Links that are located in the navigation area of a page are checked against other navigation links in all pages.|
 | **Checks For**       | Links, including image links, to the same URL have the same _anchor_, _alt_ and _title_ text.|
 | **Does Not Check**   | This check is for identical text, not similar text, so false errors may be reported.|
 
@@ -1373,10 +1373,10 @@ For example, **document-eng.html** and **document-eng.pdf**.
 ### LANGUAGE_HEADINGS
 Checks that the number of headings match in documents that are available in multiple languages. For example, **document-eng.html** and **document-fra.html**.
 
-Checks that the heading levels (<h1>, <h2> …) match in documents that are available in multiple languages.
+Checks that the heading levels (`<h1>`, `<h2>` …) match in documents that are available in multiple languages.
 
 ### TITLE_DC_TITLE_MATCH
-Checks that the <title> and the dc.title metadata content match.
+Checks that the `<title>` and the dc.title metadata content match.
 
 
 ### TP_PW_H
@@ -1421,8 +1421,8 @@ Checks that the <title> and the dc.title metadata content match.
 |----------------|---------------|
 | **Description**  | Page addresses|
 | **Checks For**       | Any language specification in the URL follows the guideline.|
-|If the language is specified in multiple places, the language is consistent.|
-|The URL language is determined from the page address as:|
+||If the language is specified in multiple places, the language is consistent.|
+||The URL language is determined from the page address as:|
 ||• One of the folder names is a language (English) or a three-letter ISO 639-2/T language code (eng).|
 ||• The file name is terminated by a three-letter ISO 639-2/T language code (-eng as in **menu-eng.html**).|
 ||• The three-letter ISO 639-2/T language code is a parameter or variable in one of the first three parameter/variable pairs of the query string (index.cfm?lang=eng).|
