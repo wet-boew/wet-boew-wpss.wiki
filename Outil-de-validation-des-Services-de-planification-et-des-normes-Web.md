@@ -821,8 +821,8 @@ Ce profil contient les jeux d’essais du WCAG 2.0.
 | | |
 |----------------|---------------|
 | **Description**  | Fournir un équivalent textuel pour l'élément applet.|
-| **Vérifie**       | Vérifie que les balises `<applet>` comportent un attribut alt avec du contenu.
-Vérifie qu’il y a du texte entre les balises `<applet>` et `</applet>`.|
+| **Vérifie**       | Vérifie que les balises `<applet>` comportent un attribut alt avec du contenu.|
+||Vérifie qu’il y a du texte entre les balises `<applet>` et `</applet>`.|
 
 
 ### CAG_2.0-H36 – 1.1.1 H36
@@ -868,7 +868,7 @@ Vérifie qu’il y a du texte entre les balises `<applet>` et `</applet>`.|
 ||Vérifie qu’il existe une balise `<label>` avec un attribut _for_ correspondant à la valeur de l’attribut _id_ pour la balise `<textarea>`.|
 ||Vérifie que la balise `<label>` se trouve avant la balise `<input>` dans la chaîne HTML si la balise `<input>` prend la valeur « text », « file » ou « password ».|
 ||Vérifie que la balise `<label>` se trouve avant la balise `<textarea>` dans la chaîne HTML.|
-||Vérifie que la balise `<label>` se trouve après la balise `<input>` dans la chaîne HTML si la balise <input> prend la valeur « checkbox » ou « radio ».|
+||Vérifie que la balise `<label>` se trouve après la balise `<input>` dans la chaîne HTML si la balise `<input>` prend la valeur « checkbox » ou « radio ».|
 | **Ne vérifie pas**   | Si l’étiquette est visible.|
 ||Vérifie si la vignette spécifie l’objet du contrôle du formulaire.|
 
