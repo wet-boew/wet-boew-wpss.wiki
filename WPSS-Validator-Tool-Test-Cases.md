@@ -1,12 +1,12 @@
 ## Contents
 
-[About the PWGSC WPSS Validation Tool](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#about-the-pwgsc-wpss-validation-tool)
+[**About the PWGSC WPSS Validation Tool**](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#about-the-pwgsc-wpss-validation-tool)
 
 [Limitations](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#limitations)
 
 [Risks](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#risks)
 
-[Web Document List](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-document-list)
+[**Web Document List**](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-document-list)
 
 [Web Site Crawler](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-site-crawler)
 
@@ -14,7 +14,7 @@
 
 [Web Server Password Protection](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-server-password-protection)
 
-[Markup Validation](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#markup-validation)
+[**Markup Validation**](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#markup-validation)
 
 [HTML/XHTML](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#htmlxhtml)
 
@@ -24,7 +24,7 @@
 
 [Robots.txt](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#robotstxt)
 
-[Link Checking](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#link-checking)
+[**Link Checking**](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#link-checking)
 
 [Broken Links](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#broken-links)
 
@@ -40,7 +40,7 @@
 
 [IPV4 Links](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#ipv4-links)
 
-[Metadata Checking](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#metadata-checking)
+[**Metadata Checking**](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#metadata-checking)
 
 [Metadata Checking Profiles](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#metadata-checking-profiles)
 
@@ -62,7 +62,7 @@
 
 [PDF File Properties](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#pdf-file-properties)
 
-[Accessibility Checking](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#accessibility-checking)
+[**Accessibility Checking**](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#accessibility-checking)
 
 [Accessibility Checking Profiles](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#accessibility-checking-profiles)
 
@@ -70,37 +70,37 @@
 
 [WCAG 2.0 Techniques Reported Under Other Techniques](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#wcag20-techniques-reported-under-other-techniques)
 
-[Layout and Design Checking](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#layout-and-design-checking)
+[**Layout and Design Checking**](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#layout-and-design-checking)
 
 [Layout and Design Checking Profiles](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#layout-and-design-checking-profiles)
 
 [SWU – Standard on Web Usability Layout and Design test cases](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#swu--standard-on-web-usability-layout-and-design-test-cases)
 
-[Web Analytics](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-analytics)
+[**Web Analytics**](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-analytics)
 
 [Web Analytics Profiles](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-analytics-profiles)
 
 [TBS Web Analytics – Standard on Privacy and Web Analytics test cases](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#tbs-web-analytics--standard-on-privacy-and-web-analytics-test-cases)
 
-[Web Interoperability](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-interoperability)
+[**Web Interoperability**](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-interoperability)
 
 [Web Interoperability Profiles](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#web-interoperability-profiles)
 
 [SWI – Standard on Web Interoperability test cases](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#swi--standard-on-web-interoperability-test-cases)
 
-[Departmental Tests Checking](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#departmental-tests-checking)
+[**Departmental Tests Checking**](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#departmental-tests-checking)
 
 [Departmental Check Profiles](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#departmental-check-profiles)
 
 [PWGSC SWU – PWGSC Standard on Web Usability Departmental Check Test Cases](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#pwgsc-swu--pwgsc-standard-on-web-usability-departmental-check-test-cases)
 
-[HTML Document Features](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#html-document-features)
+[**HTML Document Features**](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#html-document-features)
 
 [HTML Features Profiles](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#html-features-profiles)
 
 [ALL – All HTML Features](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#all--all-html-features)
 
-[Content reports](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#content-reports)
+[**Content reports**](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#content-reports)
 
 [Image Details Report](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#image-details-report)
 
