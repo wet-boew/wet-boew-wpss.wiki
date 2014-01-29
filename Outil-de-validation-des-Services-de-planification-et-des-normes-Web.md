@@ -1264,14 +1264,14 @@ Norme sur la mise en forme et la présentation pour l’utilisabilité du Web, p
 |----------------|---------------|
 | **Description**  | Pages d'entrée.|
 | **Vérifie**       | Vérifie si une image (PCIM) est présente dans l’en-tête.|
-|Vérifie si le texte de remplacement de l’image est : 
-“Government of Canada / Gouvernement du Canada” dans les pages splash avec le bouton de langue “English” à gauche; |
+||Vérifie si le texte de remplacement de l’image est :|
+|| “Government of Canada / Gouvernement du Canada” dans les pages splash avec le bouton de langue “English” à gauche; |
 ||“Gouvernement du Canada / Government of Canada” dans les pages splash avec le bouton de langue “Français” à gauche.|
-|Vérifie s’il y a un titre à gauche et à droite.|
-|Vérifie si les titres du site ne sont pas des chaînes vides.|
-|Vérifie les liens “English” et “Français”.|
-|Vérifie si une image (mot-symbole) est présente dans la section du choix de la langue.|
-|Vérifie si le texte de remplacement de l’image est “Symbol of the Government of Canada / Symbole du gouvernement du Canada” dans les pages splash avec le bouton de langue English à gauche “Symbole du gouvernement du Canada / Symbol of the Government of Canada” dans les pages splash avec le bouton de langue Français à gauche.|
+||Vérifie s’il y a un titre à gauche et à droite.|
+||Vérifie si les titres du site ne sont pas des chaînes vides.|
+||Vérifie les liens “English” et “Français”.|
+||Vérifie si une image (mot-symbole) est présente dans la section du choix de la langue.|
+||Vérifie si le texte de remplacement de l’image est “Symbol of the Government of Canada / Symbole du gouvernement du Canada” dans les pages splash avec le bouton de langue English à gauche “Symbole du gouvernement du Canada / Symbol of the Government of Canada” dans les pages splash avec le bouton de langue Français à gauche.|
 ||Vérifie les liens “Terms and Conditions” et “Avis”.|
 ||Vérifie si l’ordre des liens correspond à l’ordre des liens de langue.|
 | **Ne vérifie pas**   | L’emplacement ni la taille des éléments de la page splash.|
