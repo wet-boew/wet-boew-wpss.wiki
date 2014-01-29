@@ -889,3 +889,677 @@ Ce profil contient les jeux d’essais du WCAG 2.0.
 | **Vérifie**       | Vérifie que le nombre de balises `<embed>` est identique à celui des balises `<noembed>`.|
 | **Ne vérifie pas**   | Qu’un élément `<embed>` comporte un élément enfant `<noembed>`.|
 ||Qu’un élément enfant `<noembed>` suit immédiatement un élément `<embed>`.|
+
+
+### WCAG_2.0-H48 - 1.3.1 H48
+| | |
+|----------------|---------------|
+| **Description**  | Utiliser **ol**, **ul** et **dl** pour les listes.|
+| **Vérifie**       | Vérifie s’il y a au moins un `<li>` à l’intérieur de `<ol>` ou `<ul>`.|
+||Vérifie s’il y a au moins un `<dt>` à l’intérieur de `<dl>`.|
+| **Ne vérifie pas**   | Vérifie si le contenu qui a l’apparence d’une liste est marqué comme une liste.|
+||Vérifie que le contenu est marqué comme une liste de définitions lorsque des termes et leurs définitions sont présentés sous la forme d’une liste.|
+
+
+### WCAG_2.0-H53 – 1.1.1, 1.2.3 H53
+| | |
+|----------------|---------------|
+| **Description**  | Utiliser le corps de l'élément object.|
+| **Vérifie**       | Vérifie qu’il y a du texte entre les balises `<object>` et `</object>`.|
+
+
+### WCAG_2.0-H57 – 3.1.1 H57
+| | |
+|----------------|---------------|
+| **Description**  | Utiliser les attributs de langue dans l'élément `<html>`.|
+| **Vérifie**       | Vérifie qu’il y a un attribut _lang_ dans la balise `<html>` si le langage est HTML ou XHTML 1.0.|
+||Vérifie qu’il y a un attribut _xml:lang_ dans la balise `<html>` si le langage est XHTML 1.0 ou XHTML 2.0.|
+||Si les attributs lang et _xml:lang_ sont tous deux présents, vérifie que leurs valeurs sont identiques.|
+| **Ne vérifie pas**   | Que la valeur de l’attribut « lang » correspond à la langue principale de la page Web.|
+||Si la valeur _lang_ reflète la langue principale utilisée pour la page Web lorsque le contenu inclut moins de 1000 caractères.|
+||Si la valeur _lang_ reflète la langue principale utilisée pour la page Web lorsque la langue du contenu ne peut être déterminée (la langue du contenu correspond de près à deux langues ou plus).|
+
+
+### WCAG_2.0-H58 – 3.1.2 H58
+| | |
+|----------------|---------------|
+| **Description**  | Utiliser les attributs de langue pour identifier les changements de langue.|
+| **Vérifie**       | Vérifie, dans les documents XHTML 1.0, qu’un attribut _xml:lang_ est présent chaque fois qu’un attribut _lang_ a été précisé.| 
+||Vérifie, dans les documents XHTML 1.0, qu’un attribut _lang_ est présent chaque fois qu’un attribut _xml:lang_ a été précisé.| 
+||Si les attributs lang et _xml:lang_ sont tous deux présents, vérifie que leurs valeurs sont identiques.|
+||Vérifie, lorsque la langue du contenu peut être déterminée, qu’elle correspond à l’attribut _lang_.|
+| **Ne vérifie pas**   | Les plages de langue individuelles.  Le contenu de toutes les plages associées à une même langue est concaténé en une seule chaîne aux fins d’analyse.|
+||Si la valeur _lang_ reflète la langue principale utilisée par les plages lorsqu’il y a moins de 1000 caractères.|
+||Si la valeur _lang_ reflète la langue principale utilisée par les plages lorsque la langue du contenu ne peut être déterminée (la langue du contenu correspond de près à deux langues ou plus).|
+
+
+### WCAG_2.0-H64 – 2.4.1, 4.1.2 H64
+| | |
+|----------------|---------------|
+| **Description**  | Utiliser l'attribut _title_ des éléments frame et `<iframe>`.|
+| **Vérifie**       | Vérifie qu’un attribut _title_ est fourni pour les balises `<frame>` et `<iframe>`.|
+||Vérifie que l’attribut _title_ inclut du contenu. |
+
+
+### WCAG_2.0-H65 – 1.3.1, 3.3.2, 4.1.2 H65
+| | |
+|----------------|---------------|
+| **Description**  | Utiliser l'attribut _title_ pour identifier un champ de formulaire quand l'élément label ne peut pas être utilisé.|
+||Les commandes de formulaire qui n’ont ni étiquette ni titre sont signalées à l’aide du code d’erreur H91.|
+| **Vérifie**       | Si un attribut _title_ est présent, vérifie que celui-ci a un contenu.|
+
+
+### WCAG_2.0-H67 - 1.1.1 H67
+| | |
+|----------------|---------------|
+| **Description**  | Utiliser un attribut alt vide sans attribut title sur un élément img pour les images qui doivent être ignorées par les technologies d'assistance.|
+||Les images sont considérées décoratives si elles sont spécifiées par la configuration de l’outil (liste d’images décoratives) ou si la première occurrence d’une image dans un site ne comprend pas de texte _alt_.|
+| **Vérifie**       | Vérifie si les attribut _alt_ et _title_ est une chaîne vide pour les images décoratives.|
+
+
+### WCAG_2.0-H71 – 1.3.1, 3.3.2 H71
+| | |
+|----------------|---------------|
+| **Description**  | Fournir une description des groupes de champs à l'aide des éléments fieldset et legend.|
+| **Vérifie**       | Vérifie que chaque balise `<fieldset>` comporte une balise `<legend>`.|
+||Vérifie quel groupe d’éléments `<input>` de type ‘type="radio"’ ou ‘type="checkbox"’ possédant le même attribut de nom est contenu dans un élément `<fieldset>`.|
+| **Ne vérifie pas**   | Que les groupes d’éléments `<input>` logiquement reliés sont contenus dans un élément `<fieldset>`.|
+
+
+### WCAG_2.0-H73 – 1.3.1 H73
+| | |
+|----------------|---------------|
+| **Description**  | Utiliser l'attribut summary de l'élément table pour donner un aperçu d'un tableau de données.|
+| **Vérifie**       | Si un tableau comporte à la fois un attribut `<summary>` et un élément `<caption>`, vérifie que les deux ne sont pas identiques.|
+| **Ne vérifie pas**   | S’il s’agit d’un tableau de disposition ou d’un tableau de données.|
+||Que les tableaux de disposition ne renferment pas d’élément `<summary>`.|
+
+
+### WCAG_2.0_H74 – 4.1.1 H74
+| | |
+|----------------|---------------|
+| **Description**  | S'assurer que les balises d'ouverture et de fermeture sont utilisées conformément aux spécifications. |
+| **Vérifie**       | Vérifie que les balises d’ouverture et de fermeture sont imbriquées correctement.|
+||Vérifie qu’il n’y a pas de balises de fermeture là où elles sont interdites.|
+
+
+### WCAG_2.0-H88 : 4.1.1, 4.1.2 H88
+| | |
+|----------------|---------------|
+| **Description**  | Utiliser HTML conformément aux spécifications.|
+| **Vérifie**       | Recherche des balises et des attributs proscrits.|
+
+
+### WCAG_2.0-H91 – 2.1.1, 4.1.2 H91
+| | |
+|----------------|---------------|
+| **Description**  | Utiliser des éléments de formulaire et des liens HTML.|
+| **Vérifie**       | Vérifie que les boutons sont accompagnés de texte entre les balises `<button>` et `</button>` ou d’un attribut _title_.|
+||Vérifie que chaque balise `<fieldset>` comporte une balise `<legend>`.|
+||Vérifie que les éléments <input> de type ‘type=”button”’, ‘type=”submit”’ ou ‘type=”reset”’ comportent un attribut _value_.|
+||Vérifie que les éléments `<input>` de type ‘type=”image”’ comportent un attribut _alt_ ou _title_.|
+||Vérifie que les éléments `<input>` de type ‘type=”text”’, ‘type=”password”’, ‘type=”checkbox”’ ou ‘type=”radio”’ sont associés soit à un élément `<label>`, soit à un attribut _title_.|
+||Vérifie que la balise `<select>` est associée soit à un élément `<label>`, soit à un attribut _title_.|
+||Vérifie que la balise `<textarea>` est associée soit à un élément `<label>`, soit à un attribut _title_.|
+
+
+### WCAG_2.0-H94 – 4.1.1 H94
+| | |
+|----------------|---------------|
+| **Description**  | S'assurer que les éléments ne contiennent pas d'attributs dupliqués.|
+| **Vérifie**       | Vérifie qu’aucun attribut ne se présente plus d’une fois pour un élément donné.|
+
+
+### WCAG_2.0-PDF1 - 1.1.1 PDF1
+| | |
+|----------------|---------------|
+| **Description**  | Application d’équivalents textuels aux images au moyen de l’entrée Alt dans les documents PDF.|
+| **Vérifie**       | Que les images ont un attribut /Alt ou /AltText.|
+
+
+### WCAG_2.0-PDF2 - 2.4.5 PDF2
+| | |
+|----------------|---------------|
+| **Description**  | Création de signets dans les documents PDF.|
+| **Vérifie**       | Vérifie que les signets existent dans les documents volumineux (plus de quatre pages).|
+| **Ne vérifie pas**   | Que les signets sont liés aux sections appropriées dans le document.|
+
+
+### WCAG_2.0-PDF6 - 1.3.1 PDF6
+| | |
+|----------------|---------------|
+| **Description**  | Utilisation d’éléments de table pour le balisage des tables dans les documents PDF.|
+| **Vérifie**       | Vérifie que les tables ont des en-têtes.|
+| **Ne vérifie pas**   | Que les en-têtes de table sont dans l’ordre de lecture approprié.|
+
+
+### WCAG_2.0-PDF12 - 1.3.1, 4.1.2 PDF12
+| | |
+|----------------|---------------|
+| **Description**  | Fourni le nom, le rôle, la valeur des renseignements des champs de formulaire des documents PDF.|
+| **Vérifie**       | Vérifie la présence d’un attribut de nom (tooltip) pour les champs de formulaire. |
+| **Ne vérifie pas**   | Les attributs de rôle, de valeur ou de statut.|
+
+
+### WCAG_2.0-PDF16 - 3.1.1 PDF16
+| | |
+|----------------|---------------|
+| **Description**  | Règle la langue par défaut au moyen de l’entrée /Lang dans le catalogue de document d’un document PDF.|
+| **Vérifie**       | Vérifie que la propriété Language est définie.|
+| **Ne vérifie pas**   | Si la valeur _/Lang_ reflète la langue principale utilisée dans le document.|
+
+
+### WCAG_2.0-PDF18 – 2.4.2 PDF18
+| | |
+|----------------|---------------|
+| **Description**  | Précise le titre du document au moyen de l’entrée du dictionnaire d’informations du document d’un document PDF.|
+| **Vérifie**       | Vérifie que la propriété Title est définie.|
+
+
+### WCAG_2.0-SC3.1.1 - 3.1.1 SC3.1.1
+| | |
+|----------------|---------------|
+| **Description**  | Langue de la page.|
+| **Vérifie**       | Awaiting translation |
+
+
+### WCAG_2.0-SCR20 – 2.1.1 SCR20
+| | |
+|----------------|---------------|
+| **Description**  | Utiliser à la fois des fonctions au clavier et spécifiques à d'autres périphériques.|
+| **Vérifie**       | Si un gestionnaire d’événements est présent, vérifie que le gestionnaire d’événements correspondant (souris ou clavier) est aussi présent (p. ex., si _mouseover_ est là, _focus_ l’est aussi).|
+
+
+### WCAG_2.0-SCR21 – 1.3.1 SCR21
+| | |
+|----------------|---------------|
+| **Description**  | Utiliser les fonctions du modèle objet de document (DOM) pour ajouter du contenu à la page.|
+| **Vérifie**       | Vérifie la présence de n’importe laquelle des fonctions JavaScript suivantes : « document.write », « innerHTML », « outerHTML », « innerText » ou « outerText ».|
+
+## WCAG 2.0 Techniques signalées sous Autres techniques
+
+Awaiting translation
+
+#### C12: Utiliser les pourcentages pour les tailles de caractères
+Les problèmes liés à cette technique sont indiqués sous la technique G142.
+
+#### C13: Utiliser les tailles de caractères nommées
+Les problèmes liés à cette technique sont indiqués sous la technique G142.
+
+#### C14: Utiliser les unités en em pour les tailles de caractères
+Les problèmes liés à cette technique sont indiqués sous la technique G142.
+
+#### F62: Échec du critère de succès 1.3.1 et 4.1.1 lié à l'insuffisance d'information dans le DOM pour déterminer des relations spécifiques en XML
+Les problèmes liés à cette technique sont indiqués sous la technique F77.
+
+#### F80: Échec du critère de succès 1.4.4 survenant quand les champs texte de formulaires ne sont pas agrandis alors que le texte est agrandi à 200 %
+Les problèmes liés à cette technique sont indiqués sous la technique C28.
+
+#### F86: Échec du critère de succès 4.1.2 consistant à ne pas fournir un nom pour chaque partie d'un champ multiple comme un numéro de téléphone américain
+Les problèmes liés à cette technique sont indiqués sous la technique H44.
+
+#### F89: Échec du critère de succès 2.4.4, 2.4.9 et 4.1.2 consistant à utiliser un attribut alt vide pour une image qui est le seul contenu d'un lien
+Les problèmes liés à cette technique sont indiqués sous les techniques H30 et H91.
+
+#### G80: Fournir un bouton de soumission pour initier un changement de contexte
+Les problèmes liés à cette technique sont indiqués sous la technique H32.
+
+#### G88: Donner un titre descriptif aux pages Web
+- Les problèmes liés à cette technique sont indiqués sous les techniques H25 et PDF18.
+- H25 : Donner un titre à l'aide de l'élément title
+
+#### G90: Fournir des événements déclenchés au clavier
+Les problèmes liés à cette technique sont indiqués sous la technique SCR20.
+
+#### G162: Positionner les étiquettes afin de maximiser la prévisibilité des relations
+Les problèmes liés à cette technique sont indiqués sous la technique H44.
+
+#### G192: Se conformer entièrement aux spécifications
+Les problèmes liés à cette technique sont indiqués sous la technique G134.
+
+#### H75: S'assurer que les pages Web sont bien formées
+Les problèmes liés à cette technique sont indiqués sous la technique G134.
+
+#### H93: S'assurer que les attributs id sont uniques sur une page Web
+Les problèmes liés à cette technique sont indiqués sous la technique F77.
+
+#### SCR2: Utiliser des événements redondants au clavier et à la souris
+Les problèmes liés à cette technique sont indiqués sous la technique SCR20.
+
+
+## Vérification de la Mise en Forme et de la Présentation
+
+L’outil de vérification de la mise en forme et la présentation effectue plusieurs vérifications sur la structure, la mise en forme et la présentation de pages Web. Un profil de jeux d’essais sert à déterminer les vérifications à effectuer et à consigner dans le rapport.
+
+### Profils de vérification de la mise en forme et de la présentation
+L’outil se sert d’un profil pour dresser la liste des jeux d’essais à effectuer et à consigner dans le rapport. Voici la liste des profils :
+
+- PWGSC SWU – Norme sur la mise en forme et la présentation pour l’utilisabilité du Web, plus des jeux d’essais spécifiques à TPSGC.
+- SCT SWU – Norme sur les jeux d’essais sur la mise en forme et la présentation pour l’utilisabilité du Web.
+- NSI 2.0 – NSI 2.0 Jeux d’essais sur la mise en forme et la présentation.
+- Aucun – Aucune vérification de la mise en forme ni de la présentation.
+
+### Vous trouverez ci-dessous la liste des jeux d’essais par profil.
+PWGSC SWU – Jeux d’essais sur la mise en forme et la présentation pour l’utilisabilité du Web
+Norme sur la mise en forme et la présentation pour l’utilisabilité du Web, plus des jeux d’essais spécifiques à TPSGC.
+
+### SWU_TEMPLATE
+| | |
+|----------------|---------------|
+| **Description**  | Marqueurs de modèle.|
+| **Vérifie**       | Vérifie si les pages Web contiennent toutes les sections et sous-sections requises. Les vérifications consistent à chercher les codes, les classes de feuilles de style en cascade ou la valeur de rôle dans les balises HTML, ainsi que les liens de sauts (c.-à-d. un saut au contenu) dans l’en-tête. On prévoit mettre en œuvre les pages Web à l’aide du modèle d’utilisabilité Web du GC des modèles WET.|
+||**Pages de contenu** - Vérifie la présence de la barre de navigation du GC, de la bannière du site, de la zone de contenu ainsi que des notes en bas de page sur la date de modification et du GC sont présentes.|
+||**Pages d'entrée** - Vérifie la présence de l’en-tête (image du Programme de coordination de l’image de marque (PCIM)), des titres du site (gauche et droite), des liens de langue et de la note en bas de page sur les modalités.|
+||**Pages de messages du serveur** - Vérifie la présence de l’en-tête (image du PCIM), des titres du site (gauche et droite), des liens de langue, de la barre décorative (au dessus des modalités) et de la note en bas de page des modalités.|
+
+
+### SWU_6.1.5
+| | |
+|----------------|---------------|
+| **Description**  | Page Web des avis archives.|
+| **Vérifie**       | Vérifie la présence de tous les marqueurs d’archive nécessaires dans les pages d’archive. Une page est considérée archivée si elle compte la moitié des marqueurs.|
+||Le `<title>` de la page commence par “ARCHIVED” ou “ARCHIVÉE”.|
+||La balise de description de métadonnées commence par “ARCHIVED” ou “ARCHIVÉE”.|
+||Un en-tête d’une zone de contenu `<h1>` commence par “ARCHIVED” ou “ARCHIVÉE”.|
+||Un en-tête d’une zone de contenu `<h2>` commence par “Archived Content” ou “Information archivée dans le Web”.|
+
+
+### SWU_E2.1
+| | |
+|----------------|---------------|
+| **Description**  | Affiche le favoricône prescrit par le Programme de coordination de l'image de marque.|
+| **Vérifie**       | Vérifie si les pages Web spécifient un favoriône à l’aide d’un lien dans la section `<head>` de la page. `<link rel=”shortcut icon” href=”fip-pcim/images/favicon.ico” />`|
+||Vérifie s’il y a au maximum un favoriône spécifié.|
+||Vérifie si href n’est pas un lien brisé et fait référence à une image.|
+| **Ne vérifie pas**   | Si le favoriône est celui prescrit par le PCIM.|
+
+
+### SWU_E2.2.2
+| | |
+|----------------|---------------|
+| **Description**  | Pages de contenu, Signature visuelle prescrite par le Programme de coordination de l'image de marque.|
+| **Vérifie**       | Vérifie si une image est présente dans la barre de navigation du GC.|
+||Vérifie si le texte de remplacement de l’image est “Government of Canada” dans les pages en anglais et “Gouvernement du Canada” dans les pages en français.|
+| **Ne vérifie pas**   | L’emplacement ni la taille de l’image.|
+||Si l’image est celle prescrite par le PCIM.|
+
+
+### SWU_E2.2.3
+| | |
+|----------------|---------------|
+| **Description**  | Pages de contenu, Mot-symbole « Canada ».|
+| **Vérifie**       | Vérifie si une image est présente dans la bannière du site.|
+||Vérifie si le texte de remplacement de l’image est “Symbol of the Government of Canada” dans les pages en anglais et “Symbole du gouvernement du Canada” dans les pages en français.|
+| **Ne vérifie pas**   | L’emplacement ni la taille de l’image|
+||Si l’image est celle prescrite par le PCIM.|
+
+
+### SWU_E2.2.4
+| | |
+|----------------|---------------|
+| **Description**  | Pages de contenu, Lien de sélection de la langue d'affichage.|
+| **Vérifie**       | Vérifie s’il y a un lien pour une autre langue dans la barre de navigation du GC. S’il y a plus d’un lien obligatoire, le premier lien après les liens obligatoires doit être le lien de langue.|
+||Vérifie si le texte du lien est “Français” dans les pages en anglais et “English” dans les pages en français.|
+| **Ne vérifie pas**   | Si le lien point vers la version dans l’autre langue du document.|
+
+
+### SWU_E2.2.5
+| | |
+|----------------|---------------|
+| **Description**  | Pages de contenu, En-tête.|
+| **Vérifie**       | Vérifie si les liens nécessaires dans la barre de navigation du GC sont présents avec le bon texte d’ancrage et les bonnes valeurs _href_.|
+||Vérifie s’il n’y a pas plus de liens dans la barre de navigation du GC que les liens requis plus celui sur la langue.|
+||Vérifie s’il y a un seul champ d’entrée dans le formulaire de recherche.|
+||Vérifie si le champ d’entrée de recherche contient une valeur par défaut.|
+||Vérifie si la taille du champ d’entrée de recherche est de 27 caractères.|
+||Vérifie s’il y a un seul bouton dans le formulaire de recherche.|
+||Vérifie si l’étiquette du bouton de recherche est “Search” dans les pages en anglais et “Recherche” dans les pages en français.|
+||Vérifie s’il y a un seul lien dans la bannière du site, soit le lien du titre du site.|
+||Vérifie si, dans le lien de piste de navigation, le texte d’ancrage du premier lien est “Home” dans les pages en anglais et “Accueil” dans les pages en français.|
+||Vérifie si, dans le lien de la piste de navigation vers l’accueil, la valeur href correspond à la valeur href du lien du titre du site.|
+||Vérifie si les liens dans la section de la piste de navigations sont affichés avec la balise `<li>`.|
+||Vérifie si tous les liens de navigation du site sont des liens textes seulement (c.-à-d. sans image).|
+||Vérifie si les liens de navigation du site sont les même (texte d’ancrage et href) dans toutes les pages.|
+| **Ne vérifie pas**   | Si le lien dans la bannière du site pointe vers la page d’accueil.|
+||L’emplacement ni la taille des éléments de l’en-tête.|
+
+
+### SWU_E2.2.6
+| | |
+|----------------|---------------|
+| **Description**  | Pages de contenu, Corps.|
+| **Vérifie**       | Vérifie s’il existe une liste de définition (dl) pour la sous-section sur la date de modification.|
+||Vérifie si l’étiquette de la date de modification est affichée dans une balise dt avec l’une des valeurs ci-dessous|
+|| - Date modified:  (dans les pages en anglais)|
+|| - Version:  (dans les pages en anglais)|
+|| - Date de modification :  (dans les pages en français)|
+|| - Version:    (dans les pages en français)|
+||Vérifie s’il y a une seule étiquette de date de modification.|
+||Vérifie si la valeur de la date de modification est affichée dans une balise et qu’il ne s’agit pas d’une chaîne vide.|
+||Vérifie, si la valeur de la date de modification est une date (étiquette “Date modified:” ou “Date de modification :”), qu’elle est dans le bon format (AAAA-MM-JJ).|
+||Vérifie s’il existe une seule valeur de la date de modification.|
+||Vérifie, si la valeur de la date de modification est une date (étiquette “Date modified:” ou “Date de modification :”), qu’elle correspond à la valeur de la métadonnée **dcterms.modified**.|
+| **Ne vérifie pas**   | L’emplacement ni la taille des éléments du corps.|
+
+
+### SWU_E2.2.7
+| | |
+|----------------|---------------|
+| **Description**  | Pages de contenu, Pied de page.|
+| **Vérifie**       | Vérifie les liens “Terms and Conditions” (“Avis”) et “Transparency” (“Transparence”).|
+||Vérifie si les liens de bas de page nécessaires sont présents (c.-à-d. “About us”, “À propos de nous”).|
+||Vérifie si le lien de bas de page nécessaire “Contact us” (“Contactez-nous”) est présent.|
+||Vérifie si tous les liens de bas de page sont des liens textes seulement (c.-à-d. par d’image).|
+||Vérifie si les liens de bas de page sont les mêmes (texte d’ancrage et href) dans toutes les pages.|
+||Vérifie si les liens de bas de page nécessaires du GC sont présents avec le bon texte d’ancrage et les bonnes valeurs href.|
+||Vérifie s’il y a plus de liens de bas de page du GC que ceux nécessaires.|
+| **Ne vérifie pas**   | L’emplacement ni la taille des éléments de bas de page|
+||Les liens de bas de page optionnels|
+||La mise en forme des liens (p. ex. caractères gras)|
+||Les valeurs href des liens de bas de page.|
+
+
+### SWU_E2.4
+| | |
+|----------------|---------------|
+| **Description**  | Pages d'entrée.|
+| **Vérifie**       | Vérifie si une image (PCIM) est présente dans l’en-tête.|
+|Vérifie si le texte de remplacement de l’image est : 
+“Government of Canada / Gouvernement du Canada” dans les pages splash avec le bouton de langue “English” à gauche; |
+||“Gouvernement du Canada / Government of Canada” dans les pages splash avec le bouton de langue “Français” à gauche.|
+|Vérifie s’il y a un titre à gauche et à droite.|
+|Vérifie si les titres du site ne sont pas des chaînes vides.|
+|Vérifie les liens “English” et “Français”.|
+|Vérifie si une image (mot-symbole) est présente dans la section du choix de la langue.|
+|Vérifie si le texte de remplacement de l’image est “Symbol of the Government of Canada / Symbole du gouvernement du Canada” dans les pages splash avec le bouton de langue English à gauche “Symbole du gouvernement du Canada / Symbol of the Government of Canada” dans les pages splash avec le bouton de langue Français à gauche.|
+||Vérifie les liens “Terms and Conditions” et “Avis”.|
+||Vérifie si l’ordre des liens correspond à l’ordre des liens de langue.|
+| **Ne vérifie pas**   | L’emplacement ni la taille des éléments de la page splash.|
+||Si les liens de langue font référence aux pages d’accueil.|
+
+
+### SWU_E2.5
+| | |
+|----------------|---------------|
+| **Description**  | Pages de messages du serveur.|
+| **Vérifie**       | Vérifie si une image (PCIM) est présente dans l’en-tête.|
+||Vérifie si le texte de remplacement de l’image est “Government of Canada / Gouvernement du Canada” dans les pages de serveur bilingues avec le titre du site en anglais à gauche “Gouvernement du Canada / Government of Canada” dans les pages de serveur bilingues avec le titre du site en français à gauche.|
+||“Government of Canada” dans les pages de serveur en anglais.|
+||“Gouvernement du Canada” dans les pages de serveur en français.|
+||Vérifie si une image (mot-symbole) est présente dans l’en-tête.|
+||Vérifie si le texte de remplacement de l’image est “Symbol of the Government of Canada / Symbole du gouvernement du Canada” dans les pages de serveur bilingues avec le titre du site en anglais à gauche “Symbole du gouvernement du Canada / Symbol of the Government of Canada” dans les pages de serveur bilingues avec le titre du site en français à gauche.|
+||“Symbol of the Government of Canada” dans les pages de serveur en anglais.||
+||“Symbole du gouvernement du Canada” dans les pages de serveur en français.||
+||Vérifie s’il y a un titre du titre à gauche et à droite (optionnel).|
+||Vérifie si les titres du site ne sont pas des chaînes vides.|
+||Vérifie si les titres du site sont des liens.|
+||Vérifie si les liens “Home” (“Accueil”) et “Contact us” (“Contactez-nous”) sont dans le corps de la page.
+||Vérifie si le lien de bas de page “Terms and conditions” (“Avis”) est présent.|
+| **Ne vérifie pas**   | L’emplacement ni la taille des éléments de la page de serveur.|
+||Si les liens du titre du site font référence aux pages d’accueil.|
+||Les valeurs _href_ des liens.|
+
+
+## Intéroperabilité Web
+L’outil de vérification de l’interopérabilité Web fait une série de vérifications sur la structure, l’encodage et la mise en forme des pages et des fils de nouvelles Web. Un profil de jeux d’essais sert à déterminer les vérifications à effectuer et à consigner dans le rapport.
+ 
+### Profils d’interopérabilité Web
+L’outil se sert d’un profil pour dresser la liste des jeux d’essais à effectuer et à consigner dans le rapport.  Vous trouvez ci-dessous la liste des profils de contrôle des métadonnées.
+
+L’outil utilise un profil pour spécifier la liste des jeux d’essais à vérifier et sur lesquels établir un rapport. Voici la liste des profils disponibles :
+
+- SWI - Jeux d’essais de la norme sur l’interopérabilité Web.
+- Aucun – pas de vérification de l’interopérabilité
+
+Vous trouverez ci-dessous une liste des jeux d’essais pour chaque profil.  
+
+### Jeux d’essais de la norme sur l’interopérabilité Web
+Ce profil contient des jeux d’essais pour la norme sur l’interopérabilité du Web.
+
+### SWI_B
+| | |
+|----------------|---------------|
+| **Description**  | Exigences relatives aux fils de nouvelles.|
+| **Vérifie**       | Vérifie si le fil de nouvelles du site Web est créé conformément à la norme Atom.|
+||Vérifie si un fil de nouvelles Atom est disponible dans le site Web pour tous les fils de nouvelles autres que Atom (comme RSS). Atom and RSS feeds match if they have the same title.|
+||Vérifie si l’attribut xml:lang indique la langue d’un fil de nouvelles.|
+||Vérifie si les fils de nouvelles Atom contiennent toutes les étiquettes nécessaires à la structure et à la description du fil de nouvelles.|
+||Vérifie si les fils de nouvelles Atom contiennent toutes les étiquettes nécessaires à la structure et à la description du fil de nouvelles.|
+|| **Awaiting further translation**|
+| **Ne vérifie pas**   | Vérifie que le contenu du fil de nouvelles est mis à jour fréquemment.|
+||That the `<uri>` value is the URL of primary departmental Web site.|
+
+
+### SWI_C
+| | |
+|----------------|---------------|
+| **Description**  | Exigences relatives à l'encodage des caractères.|
+| **Vérifie**       | Vérifie si UTF-8 est utilisé pour l’encodage de pages Web HTML et de fils de nouvelles.|
+
+
+### SWI_D
+| | |
+|----------------|---------------|
+| **Description**  | Exigences relatives au langage de balisage.|
+| **Vérifie**       | Vérifie si HTML5 est utilisé pour l’encodage de pages Web HTML.|
+||Vérifie qu’un attribut _rel_ apparaît dans les balises `<link>`.|
+||Vérifie que tous les attributs _rel_ contiennent une valeur valide pour pour les balises `<a>`, `<area>` et `<link>`.|
+||Vérifie que les balises `<link>` qui réfèrent aux fichiers CSS comprennent la valeur _stylesheet_ dans l’attribut _rel_.|
+||Vérifie que les balises `<a>` et `<area>` qui réfère à des documents of the current site do not have la valeur _external_ dans l’attribut _rel_.|
+||Vérifier que les balises `<a>` ou `<area>` qui réfèrent à des documents non-textes ou non-HTML (PDF) du même domaine avec le même titre comprennent la valeur _alternate_ dans l’attribut _rel_.|
+| **Ne vérifie pas**   | Vérifie si les propriétés sémantiques spécifiques à HTML5 sont utilisées lorsque cela est applicable.|
+||Vérifie si les liens de type HTML5 sont utilisés lorsque cela est applicable.|
+||Que les liens vers des fichiers CSS externes au site actuel comprennent la valeur _external_ dans l’attribut _rel_.|
+||N’importe quelle autre valeur d’attribut _rel_.|
+
+La liste des valeurs d’attribut « rel » valides provient des sources suivantes 
+
+- http://www.w3.org/TR/2011/WD-html5-20110525/links.html#linkTypes
+- http://microformats.org/wiki/existing-rel-values#HTML5_link_type_extensions
+
+
+## Vérification du contenu
+La fonction de vérification du contenu soumet les documents Web à un certain nombre d’essais relatifs au contenu. Ces essais sont de nature machinale (p. ex., la recherche de contenu en double), et non de nature qualitative (p. ex., la correspondance entre une description et une image). Un profil de jeux d’essais sert à déterminer les vérifications à effectuer et à consigner dans le rapport.
+ 
+### Profils de vérification du contenu
+
+L’outil se sert d’un profil pour dresser la liste des jeux d’essais à effectuer et à consigner dans le rapport. Le profil de vérification du contenu est le suivant :
+
+- TPSGC NFE
+- Tous – Tous les jeux d’essais
+
+Vous trouverez ci-dessous la liste des jeux d’essais par profil.
+ 
+### TOUS – Tous les jeux de vérification du contenu
+
+### CONTENT_URL_LANGUAGE – La langue de l’adresse URL correspond à la langue du contenu
+- Vérifie que la langue de l’adresse URL correspond à la langue du contenu.
+
+La langue d’une adresse URL est déterminée par l’adresse de la page de la façon suivante :
+
+- Le nom d’un des dossiers est une langue (p. ex., « english ») ou un code de langue ISO 639-2/T de trois lettres (p. ex., « eng »).
+- Le nom du fichier se termine par un code de langue ISO 639-2/T (p. ex., « -eng » dans menu-eng.html).
+- Le code de langue ISO 639-2/T constitue un paramètre ou une variable de la chaîne de requête (p. ex., index.cfm?lang=eng).
+
+La langue du contenu est déterminée par l’analyse du texte du document Web à l’aide d’un outil de catégorisation de textes.
+
+### DUPLICATE_HEADINGS
+
+- Recherche des en-têtes de section en double dans un document.
+
+Un en-tête est considéré comme un double s’il respecte l’une des conditions suivantes :
+
+- Il contient le même texte que l’un de ses parents (p. ex., le texte de `<h2>` est identique à celui de `<h1>`).
+- Il contient le même texte que l’un de ses pairs (p. ex., le texte de deux `<h2>` ayant le même parent est identique).
+
+### DUPLICATE_TITLES
+
+- Recherche des documents du même format (p. ex., HTML) qui ont le même titre. Les documents de formats différents (p. ex., HTML et PDF) peuvent avoir le même titre.
+
+### HTML_PDF_TITLE
+
+- Vérifie qu’un document HTML et sa version PDF (s’il y a lieu) ont le même titre.
+
+Un document HTML et un document PDF sont considérés comme deux versions d’un même document si leur adresse URL est identique, à l’exception du suffixe du nom de fichier (p. ex., **document-eng.html** et **document-eng.pdf**).
+
+### LANGUAGE_HEADINGS
+
+- Vérifie si le nombre d’en-tête est le même dans les documents disponibles dans plusieurs langues (p. ex. , **document-eng.htm**l et **document-fra.html**).
+- Vérifie si les échelons d’en-tête (`<h1>`, `<h2>` …) sont les mêmes dans les documents disponibles dans plusieurs langues.
+
+### TITLE_DC_TITLE_MATCH
+
+- Vérifie que le contenu des balises `<title>` et **dc.title** est identique.
+
+
+### TP_PW_H
+| | |
+|----------------|---------------|
+| **Description**  | Structure de l'en-tête.|
+| **Vérifie**       | Vérifie si les en-têtes de section s’enchaînent correctement (p. ex., `<h1>` suivi de `<h2>`, `<h2>` suivi de `<h2>` ou `<h3>`, `<h3>` suivi de `<h3>` ou `<h4>`, etc.).|
+||Vérifie s’il y a au maximum un `<h1>` dans la section du contenu.|
+
+
+### TP_PW_MAILTO
+| | |
+|----------------|---------------|
+| **Description**  | Vérifie s’il y a une adresse de courriel invalide dans l’ancrage du lien _mailto_.|
+| **Vérifie**       | Vérifie que le texte d’appel d’un lien _mailto:_ correspond à l’adresse de l’attribut _mailto:_.|
+||Vérifie que l’adresse est bien formée.|
+| **Ne vérifie pas**   | Que l’adresse électronique est valide.|
+
+
+### TP_PW_TECH
+| | |
+|----------------|---------------|
+| **Description**  | Technologies de base.|
+| **Vérifie**       | Vérifie que des balises `<frame>` sont utilisées et que le type de document est « Frameset ».|
+||Si le langage XHTML est employé, vérifie que la version est 1.0 ou une version plus récente.|
+||Si le langage HTML est employé, vérifie que la version est 5.0 ou une version plus récente.|
+
+
+### TP_PW_TEMPLATE
+| | |
+|----------------|---------------|
+| **Description**  | Intégrité du modèle.|
+| **Vérifie**       | Vérifie si toutes les références aux fichiers du modèle (comme les images, les feuilles de styles en cascade et les scripts Java) portent sur e même serveur Web.|
+||Vérifie s’il y a un fichier manifeste dans le répertoire des fichiers du modèle dans le serveur Web.|
+||Vérifie si tous les fichiers énumérés dans le manifeste existent dans le serveur avec la même vérification (c.-à-d. qu’ils n’ont pas été modifiés). |
+||Vérifie les pages Web pour déterminer si certains fichiers de soutien (feuilles de styles en cascade et script Java) sont tirés des fichiers du modèle. |
+||Vérifie si la version de la trousse du modèle n’est pas désuète.|
+| **Ne vérifie pas**   | S’il y a des fichiers supplémentaires dans le répertoire du modèle dans le serveur Web.|
+
+
+### TP_PW_URL
+| | |
+|----------------|---------------|
+| **Description**  | Adresses de page.|
+| **Vérifie**       | Vérifie si la spécification de la langue dans l’adresse respecte les lignes directrices.|
+||Si la langue est précisée à plusieurs endroits, vérifie que les désignations sont uniformes.|
+||La langue d’une adresse URL est déterminée par l’adresse de la page de la façon suivante :|
+||- Le nom d’un des dossiers est une langue (p. ex., « english ») ou un code de langue ISO 639-2/T de trois lettres (p. ex., « eng »).|
+||- Le nom du fichier se termine par un code de langue ISO 639-2/T (p. ex., « -eng » dans **menu-eng.html**).|
+||- Le code de langue ISO 639-2/T constitue un paramètre ou une variable de l’une des trois premières paires paramètre-variable de la chaîne de requête (p. ex., index.cfm?lang=eng).|
+
+## Caractéristiques des documents HTML
+La fonction de détection des caractéristiques des documents HTML répertorie les documents HTML qui présentent des particularités (p. ex., des formulaires ou des tables). Un profil sert à déterminer les caractéristiques à consigner dans le rapport.
+ 
+### Profil de caractéristiques HMTL
+L’outil se sert d’un profil pour dresser la liste des caractéristiques à consigner dans le rapport. Le profil de caractéristiques HMTL est le suivant :
+
+- Toutes – Toutes les caractéristiques HTML
+
+### TOUTES – Toutes les caractéristiques HTML
+
+### Balises HTML
+Le rapport indique les pages qui contiennent les balises HTML suivantes :
+
+| | |||
+|----------------|---------------|-------------|------------|
+|`<applet>`|`<onchange>`|`<onload>`|`<onselect>`|
+|`<embed>`|`<onclick>`|`<onmousedown>`|`<onsubmit>`|
+|`<form>`|`<ondbclick>`|`<onmousemove>`|`<onunload>`|
+|`<frame>`|`<onfocus>`|`<onmouseout>`|`<pre>`|
+|`<ismap>`|`<onkeydown>`|`<onmouseover>`|`<table>`|
+|`<object>`|`<onkeypress>`|`<onmouseup>`|`<tabindex>`|
+|`<onblur>`|`<onkeyup>`|`<onreset>`|`<usemap>`|			
+
+### Renvois à des documents qui ne sont pas en HTML
+
+Le rapport indique les pages qui contiennent des renvois aux types de documents suivants (p. ex., liens) :
+
+- Flash. 
+- Multimédia (p. ex., audio ou vidéo)
+- Non HTML (p. ex., PDF, Microsoft Word ou texte)
+
+### Autre caractéristique
+Le rapport indique les pages qui contiennent la caractéristique suivante :
+
+- Un lien qui ouvre une nouvelle fenêtre ou une fenêtre contextuelle (target=”_blank”).
+
+## Rapports sur le Contenu
+
+Plusieurs rapports sur le contenu sont générés pas WPSS_Tool dans le but d’aider les utilisateurs à mener des essais sur le contenu. Ces rapports sont formatés en HTML et sont générés à l’aide du menu Sauvegarder sous dans la fenêtre des résultats du WPSS_Tool. Les types de rapports et les détails sont indiqués ci-dessous.
+
+### Rapport détaillé sur les images
+Le rapport sur les images présente des détails sur toutes les images contenus dans l’ensemble des documents analysés par l’outil (soit par recherche dans le site ou à l’aide d’une liste d’adresses). Le nom du rapport a un suffixe “_img.html” et est enregistré dans le même dossier que les autres rapports. Le rapport comprend une liste d’images classées avec les détails indiqués ci-dessous.
+
+Fichier complet des adresses des images
+
+- L’image (le rapport comprend une balise <img> pour afficher l’image).
+- Un tableau qui comprend les éléments suivants :
+- La langue du contexte de l’image (p. ex., si elle affichée dans une page en français)
+- La valeur de l’attribut ‘alt’
+- La valeur de l’attribut ‘title’
+- La liste des adresses qui font référence à l’image.
+
+### Exemple de rapport
+Vous trouverez ci-dessous un extrait d’un rapport détaillé sur les images.
+
+
+http://webdev02.tpsgc-pwgsc.gc.ca/clf20/images/lffl.gif
+
+ ![Leaf logo](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/leaf.gif)
+
+|lang	|alt	|title	|URLs that contain the image|
+|-------|------|-----|--------------------|
+|eng	|“”    |“”   |* http://webdev02.tpsgc-pwgsc.gc.ca/comm/cn-cu-eng.html|
+|||| * http://webdev02.tpsgc-pwgsc.gc.ca/comm/index-eng.html|
+|||| * http://webdev02.tpsgc-pwgsc.gc.ca/comm/services-eng.html|
+|fra	|“”	|“”|* http://webdev02.tpsgc-pwgsc.gc.ca/comm/cn-cu-fra.html|
+|||| * http://webdev02.tpsgc-pwgsc.gc.ca/comm/index-fra.html|
+|||| * http://webdev02.tpsgc-pwgsc.gc.ca/comm/services-fra.html|
+
+
+http://webdev02.tpsgc-pwgsc.gc.ca/clf20/images/sig-eng.gif
+
+![PWGSC Banner](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/sig-eng.gif)
+
+|lang	|alt	|title	|URLs that contain the image|
+|-------|------|-----|--------------------|
+|eng	|“Public Works and Government Services Canada”    |“”   |* http://webdev02.tpsgc-pwgsc.gc.ca/comm/cn-cu-eng.html|
+||||* http://webdev02.tpsgc-pwgsc.gc.ca/comm/index-eng.html|
+|||| * http://webdev02.tpsgc-pwgsc.gc.ca/comm/services-eng.html|
+
+### Rapport sur les en-têtes
+Le rapport sur les en-têtes présente une liste de tous les en-têtes trouvés dans le contenu de l’ensemble des documents analysés par l’outil (soit par recherche dans le site ou à l’aide d’une liste d’adresses). Le nom du rapport a un suffixe “_img.html” et est enregistré dans le même dossier que les autres rapports. Le rapport comprend une liste des adresses des documents avec les détails indiqués ci-dessous.
+
+- Adresse complète du document
+- La balise `<title>` du document.
+- Une liste de tous les en-têtes de la zone de contenu avec l’échelon.
+
+### Exemple de rapport
+
+Vous trouverez ci-dessous un extrait d’un rapport sur les en-têtes.
+
+http://webdev02.tpsgc-pwgsc.gc.ca/comm/cn-cu-fra.html
+
+Title =" Contactez-nous - TPSGC"
+
+- H1: Contactez-nous
+- H2: Demandes de renseignements généraux
+- H3: Par téléscripteur (ATS)
+- H3: Par la poste
+- H3: Par courriel
+- H3: Par formulaire électronique
+- H2: Énoncé de confidentialité
