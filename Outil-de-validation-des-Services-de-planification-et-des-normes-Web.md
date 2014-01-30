@@ -74,35 +74,37 @@
 
 - [Profils de vérification de la mise en forme et de la présentation](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-profils-de-v%C3%A9rification-de-la-mise-en-forme-et-de-la-pr%C3%A9sentation)
 
-- [PWGSC SWU – Jeux d’essais sur la mise en forme et la présentation pour l’utilisabilité du Web](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-WORDS)
+- [PWGSC SWU – Jeux d’essais sur la mise en forme et la présentation pour l’utilisabilité du Web](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-pwgsc-swu--jeux-dessais-sur-la-mise-en-forme-et-la-pr%C3%A9sentation-pour-lutilisabilit%C3%A9-du-web)
 
-  - SWU_TEMPLATE
+  - [SWU_TEMPLATE](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#swu_template)
 
-**INTÉROPERABILITÉ WEB**
+[**INTÉROPERABILITÉ WEB**](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-int%C3%A9roperabilit%C3%A9-web)
 
-- Profils d’interopérabilité Web
+- [Profils d’interopérabilité Web](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-profils-dinterop%C3%A9rabilit%C3%A9-web)
 
-  - Jeux d’essais de la norme sur l’interopérabilité Web
+  - [Jeux d’essais de la norme sur l’interopérabilité Web](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-jeux-dessais-de-la-norme-sur-linterop%C3%A9rabilit%C3%A9-web)
 
-**VÉRIFICATION DU CONTENU**
+[**VÉRIFICATION DU CONTENU**](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-v%C3%A9rification-du-contenu)
 
-- Profils de vérification du contenu
+- [Profils de vérification du contenu](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-profils-de-v%C3%A9rification-du-contenu)
 
-  - TOUS – Tous les jeux de vérification du contenu
+  - [TOUS – Tous les jeux de vérification du contenu](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-tous--tous-les-jeux-de-v%C3%A9rification-du-contenu)
 
-**CARACTÉRISTIQUES DES DOCUMENTS HTML**
+[**CARACTÉRISTIQUES DES DOCUMENTS HTML**](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-caract%C3%A9ristiques-des-documents-html)
 
-- Profil de caractéristiques HMTL
+- [Profil de caractéristiques HMTL](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-profil-de-caract%C3%A9ristiques-hmtl)
 
-  - TOUTES – Toutes les caractéristiques HTML
+  - [TOUTES – Toutes les caractéristiques HTML](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-toutes--toutes-les-caract%C3%A9ristiques-html)
 
-**RAPPORTS SUR LE CONTENU**
+[**RAPPORTS SUR LE CONTENU**](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#rapports-sur-le-contenu)
 
-  - Exemple de rapport
+  - [Rapport détaillé sur les images](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-rapport-d%C3%A9taill%C3%A9-sur-les-images)
 
-- Rapport sur les en-têtes
+  - [Exemple de rapport](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#exemple-de-rapport)
 
-  - Exemple de rapport
+- [Rapport sur les en-têtes](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-rapport-sur-les-en-t%C3%AAtes)
+
+  - [Exemple de rapport](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#exemple-de-rapport)
 
 ***
 
