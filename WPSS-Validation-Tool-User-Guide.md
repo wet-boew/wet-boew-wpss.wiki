@@ -170,7 +170,7 @@ If you do not have the Perl or Python, you will need to install them manually. Y
 
 For the Perl and Python installs, accept the default settings during the installation process.
 
-[**Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#contents)
+[**Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validation-Tool-User-Guide#wiki-contents)
  
 ### Remove Existing .pl File Associations
 
