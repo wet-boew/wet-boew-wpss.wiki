@@ -3,73 +3,73 @@ December 20, 2013
 
 ## Contents
 
-[Introduction](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-introduction)
+[**Introduction**](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-introduction)
 
-[Tool Limitations](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-tool-limitations)
+- [Tool Limitations](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-tool-limitations)
 
-[Installation] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-installation)
+[**Installation**] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-installation)
 
-[System Requirements] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-system-  requirements)
+- [System Requirements] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-system-  requirements)
 
-[Remove Existing .pl File Associations] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-remove-existing-pl-file-associations)
+- [Remove Existing .pl File Associations] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-remove-existing-pl-file-associations)
 
-[Installing the WPSS Open Data Tool] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-installing-the-wpss-open-data-tool)
+- [Installing the WPSS Open Data Tool] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-installing-the-wpss-open-data-tool)
 
-[Uninstall] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-uninstall)
+[**Uninstall**] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-uninstall)
 
-  [Uninstalling Perl] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-uninstalling-perl)
+- [Uninstalling Perl] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-uninstalling-perl)
 
-  [Uninstalling Python] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-uninstalling-python)
+- [Uninstalling Python] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-uninstalling-python)
 
-[Using the WPSS Open Data Tool] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-using-the-wpss-open-data-tool)
+[**Using the WPSS Open Data Tool**] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-using-the-wpss-open-data-tool)
 
-  [Open Data Tab] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-open-data-tab)
+- [Open Data Tab] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-open-data-tab)
 
-  [Configuration Tab] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-configuration-tab)
+- [Configuration Tab] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-configuration-tab)
 
-[Profiles] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-profiles)
+[**Profiles**] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-profiles)
 
-[Results Window] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-results-window)
+[**Results Window**] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-results-window)
 
-  [Stopping the Analysis] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-stopping-the-analysis)
+- [Stopping the Analysis] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-stopping-the-analysis)
 
-  [Reporting Passes and Fails] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-reporting-passes-and-fails)
+- [Reporting Passes and Fails] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-reporting-passes-and-fails)
 
-  [Saving Results] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-saving-results)
+- [Saving Results] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-saving-results)
 
-[Command Line Interface] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-command-line-interface)
+[**Command Line Interface**] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-command-line-interface)
 
-  [Status and Progress] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-status-and-progress)
+- [Status and Progress] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-status-and-progress)
 
-  [Viewing Results] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-viewing-results)
+- [Viewing Results] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-viewing-results)
 
-  [Language Switching] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-language-switching)
+- [Language Switching] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-language-switching)
 
-[Troubleshooting] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-troubleshooting)
+[**Troubleshooting**] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-troubleshooting)
 
-  [Perl Command Line Interpreter Error] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-perl-command-line-interpreter-error)
+- [Perl Command Line Interpreter Error] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-perl-command-line-interpreter-error)
 
-  [500 Internal Server Error] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-500-internal-server-error)
+- [500 Internal Server Error] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-500-internal-server-error)
 
-[Test Cases] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-test-cases)
+[**Test Cases**] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-test-cases)
 
-  [OD_1 - Open data URL] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-od_1---open-data-url)
+- [OD_1 - Open data URL] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-od_1---open-data-url)
 
-  [OD_2 - Character encoding requirements] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-od_2---character-encoding-requirements)
+- [OD_2 - Character encoding requirements] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-od_2---character-encoding-requirements)
 
-  [OD_3 – Mark-up language requirements] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-od_3--mark-up-language-requirements)
+- [OD_3 – Mark-up language requirements] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-od_3--mark-up-language-requirements)
 
-  [OD_CSV_1 – CSV Data] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-od_csv_1--csv-data)
+- [OD_CSV_1 – CSV Data] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-od_csv_1--csv-data)
 
-  [OD_TXT_1 – TXT Dictionary] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-od_txt_1--txt-dictionary)
+- [OD_TXT_1 – TXT Dictionary] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-od_txt_1--txt-dictionary)
 
-  [OD_API_1 - Open data URL] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-od_api_1---open-data-url)
+- [OD_API_1 - Open data URL] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-od_api_1---open-data-url)
 
-  [OD_API_2 - Character encoding requirements] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-od_api_2---character-encoding-requirements)
+- [OD_API_2 - Character encoding requirements] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-od_api_2---character-encoding-requirements)
 
-  [OD_API_3 – Mark-up language requirements] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-od_api_3--mark-up-language-requirements)
+- [OD_API_3 – Mark-up language requirements] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-od_api_3--mark-up-language-requirements)
 
-  [TP_PW_OD_CSV_1 – CSV Header Row] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-tp_pw_od_csv_1--csv-header-row)
+- [TP_PW_OD_CSV_1 – CSV Header Row] (https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-tp_pw_od_csv_1--csv-header-row)
 
 
 ***
