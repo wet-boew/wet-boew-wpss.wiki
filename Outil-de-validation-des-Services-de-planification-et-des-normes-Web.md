@@ -1139,8 +1139,10 @@ L’outil se sert d’un profil pour dresser la liste des jeux d’essais à eff
 - NSI 2.0 – NSI 2.0 Jeux d’essais sur la mise en forme et la présentation.
 - Aucun – Aucune vérification de la mise en forme ni de la présentation.
 
-### Vous trouverez ci-dessous la liste des jeux d’essais par profil.
-PWGSC SWU – Jeux d’essais sur la mise en forme et la présentation pour l’utilisabilité du Web
+Vous trouverez ci-dessous la liste des jeux d’essais par profil.
+
+### PWGSC SWU – Jeux d’essais sur la mise en forme et la présentation pour l’utilisabilité du Web
+
 Norme sur la mise en forme et la présentation pour l’utilisabilité du Web, plus des jeux d’essais spécifiques à TPSGC.
 
 ### SWU_TEMPLATE
