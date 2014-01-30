@@ -100,11 +100,11 @@
 
   - [Rapport détaillé sur les images](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-rapport-d%C3%A9taill%C3%A9-sur-les-images)
 
-  - [Exemple de rapport](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#exemple-de-rapport)
+  - [Exemple de rapport](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-exemple-de-rapport)
 
 - [Rapport sur les en-têtes](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-rapport-sur-les-en-t%C3%AAtes)
 
-  - [Exemple de rapport](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#exemple-de-rapport)
+  - [Exemple de rapport](https://github.com/wet-boew/wet-boew-wpss/wiki/Outil-de-validation-des-Services-de-planification-et-des-normes-Web#wiki-exemple-de-rapport)
 
 ***
 
