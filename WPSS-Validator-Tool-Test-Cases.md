@@ -66,7 +66,7 @@
 
 - [Accessibility Checking Profiles](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#wiki-accessibility-checking-profiles)
 
-  - [WCAG 2.0](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#wiki-wcag20)
+  - [WCAG 2.0](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#wiki-wcag-20)
 
   - [WCAG 2.0 Techniques Reported Under Other Techniques](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases#wiki-wcag20-techniques-reported-under-other-techniques)
 
