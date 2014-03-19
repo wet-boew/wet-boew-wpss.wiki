@@ -456,7 +456,7 @@ This profile contains WCAG 2.0 test cases.
 | **Checks For**       | If non-decorative images are loaded using CSS.|
 | **Does Not Check**   | If the information is provided to assistive technologies and is also available when the CSS image is not displayed.|
 
-### CAG_2.0-F4 – 2.2.2 F4
+### WCAG_2.0-F4 – 2.2.2 F4
 | | |
 |----------------|---------------|
 | **Description**  | Failure of success criterion 2.2.2 due to using _text-decoration:blink_ without a mechanism to sop it in less than five seconds. |
