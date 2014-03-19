@@ -828,7 +828,7 @@ This profile contains WCAG 2.0 test cases.
 ||That the label identifies the purpose of the form control.|
 
 
-### CAG_2.0-H45 - 1.1.1 H45
+### WCAG_2.0-H45 - 1.1.1 H45
 | | |
 |----------------|---------------|
 | **Description**  | Using the _longdesc_ attribute.|
@@ -915,7 +915,7 @@ This profile contains WCAG 2.0 test cases.
 | **Checks For**       | If the _alt_ and _title_ attributes are empty string for images that are decorative.|
 
 
-### CAG_2.0-H71 - 1.3.1, 3.3.2 H71
+### WCAG_2.0-H71 - 1.3.1, 3.3.2 H71
 | | |
 |----------------|---------------|
 | **Description**  | Providing a description for groups of form controls using `<fieldset>` and `<legend>` elements.|
@@ -1008,7 +1008,7 @@ This profile contains WCAG 2.0 test cases.
 | **Does Not Check**   | That the _/Lang_ value reflects the primary language used in the document.|
 
 
-### CAG_2.0-PDF18 – 2.4.2 PDF18
+### WCAG_2.0-PDF18 – 2.4.2 PDF18
 | | |
 |----------------|---------------|
 | **Description**  | Specifying the document title using the Title entry in the document information dictionary of a PDF document.|
