@@ -1,7 +1,7 @@
 # WPSS Validator Tool Test Cases
 
 The PWGSC WPSS Validation Tool combines a number of individual analysis and validation functions into a single tool. This tool provides web developers and quality assurance testers the ability to perform a number of Web site and Web page analysis and validation tasks at the same time. The analysis and validation functions applied to Web sites and Web documents include:
-* markup validation
+* [mark-up validation](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases-Mark-up-Validation-Checking)
 * [link violation checking](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases-Link-Checking) 
 * [metadata checking](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases-Metadata-Checking)
 * accessibility checking
