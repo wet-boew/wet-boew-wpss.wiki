@@ -5,8 +5,7 @@ The metadata checking of the WPSS Validation Tool analyses metadata within HTML/
 * that non-white space content is provided where required.
 * the content value where the value set is known. For example, language values.
 * the content format where it must have a specific pattern. For example, date values. 
-The metadata check also checks PDF documents for the presence of required file properties. Details on the PWGSC HTML/XHTML metadata tags and content is detailed at
-http://source.tpsgc-pwgsc.gc.ca/comm/web/w2/inter-meta-eng.html
+The metadata check also checks PDF documents for the presence of required file properties. 
 
 ## Metadata Checking Profiles
 The Validation Tool uses a profile to check for the required metadata tags or PDF file properties. The profile specifies the metadata tag name or PDF file property name, whether or not they need content and the content type. The metadata profiles used are:
