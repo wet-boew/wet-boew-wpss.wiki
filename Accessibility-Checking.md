@@ -191,6 +191,11 @@ This profile contains WCAG 2.0 test cases.
 |----------------|---------------|
 | Description |Failure of Success Criterion 2.2.1 due to using server-side techniques to automatically redirect pages after a time-out.
 | Checks For |HTTP header for a “refresh” field with a time out greater than zero.
+### WCAG_2.0-F62
+|||
+|----------------|---------------|
+| Description |Failure of Success Criterion 1.3.1 and 4.1.1 due to insufficient information in DOM to determine specific relationships in XML.
+| Checks For |A form attribute on an `<input>`, that is not inside a form, to associate the input to a `<form>`. An onchange or onclick attribute on an `<input>`, that is not inside a form, to provide behaviour to the input.
 ### WCAG_2.0-F65 
 |||
 |----------------|---------------|
@@ -507,8 +512,6 @@ Failures are reported under technique G142: Using a technology that has commonly
 Failures are reported under technique G142: Using a technology that has commonly available user agents that support zoom.
 * C14: Using em units for font sizes
 Failures are reported under technique G142: Using a technology that has commonly available user agents that support zoom.
-* F62: Failure of Success Criterion 1.3.1 and 4.1.1 due to insufficient information in DOM to determine specific relationships in XML
-Failures are reported under technique F77: Failure of Success Criterion 4.1.1 due to duplicate values of type ID.
 * F70: Failure of Success Criterion 4.1.1 due to incorrect use of start and end tags or attribute markup
 Failures are reported under technique G134: Validating Web pages.
 * F80: Failure of Success Criterion 1.4.4 when text-based form controls do not resize when visually rendered text is resized up to 200%
