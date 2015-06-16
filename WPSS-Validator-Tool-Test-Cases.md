@@ -4,7 +4,7 @@ The PWGSC WPSS Validation Tool combines a number of individual analysis and vali
 * [mark-up validation](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases-Mark-up-Validation-Checking)
 * [link violation checking](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases-Link-Checking) 
 * [metadata checking](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases-Metadata-Checking)
-* [accessability (WCAG 2.0) checking](https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases-Accessibility-Checking)
+* [accessability (WCAG 2.0) checking](https://github.com/wet-boew/wet-boew-wpss/wiki/Accessibility-Checking)
 * [layout and design checking] (https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases-Layout-and-Design-Checking)
 * [Web analytics] (https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases-Web-Analytics-Checking)
 * [interoperability checking] (https://github.com/wet-boew/wet-boew-wpss/wiki/WPSS-Validator-Tool-Test-Cases-Web-Interoperability-Checking)
