@@ -153,7 +153,7 @@ Go to **Start > Programs > WPSS_Tool > Uninstall**.
 2. Click **Add or Remove Programs**.
 3. Locate the Python installation and click **Remove**.
 
-##Using the WPSS Open Data Tool
+## Using the WPSS Open Data Tool
 
 **To start the PWGSC WPSS Open Data Tool:**
 
@@ -181,7 +181,7 @@ The **Configuration** tab enables you to select the option for the analysis. The
 
 [**Top of Page**](https://github.com/wet-boew/wet-boew-wpss/wiki/Open-Data-Tool-User-Guide#wiki-contents)
  
-##Profiles
+## Profiles
 You can save the open data details in a configuration profile for sharing, or easy access if you want to use the WPSS Open Data Tool again.
 
 **To save the data profile:**
@@ -232,7 +232,7 @@ For example, you save the results in the file od_results, the actual files are:
 
 It is suggested that you use the same name for the results as the data site profile name, and save the results in the **\WPSS_Tool** folder.
 
-##Command Line Interface
+## Command Line Interface
 The WPSS Open Data Tool is available from the GUI interface and from the command prompt.
 
 **To access the command line version:**
@@ -270,7 +270,7 @@ If no language selection is made, the language is determined from the operating 
 
 ## Troubleshooting
 
-###Perl Command Line Interpreter Error
+### Command Line Interpreter Error
 The WPSS Open Data Tool uses a number of Perl modules. These modules may have errors that cause the program to fail. You may encounter the following message:
 
 ![Perl error message](https://raw.github.com/wet-boew/wet-boew-wpss/master/screen_captures/perl_error_message.png) 
