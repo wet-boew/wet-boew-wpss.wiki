@@ -88,17 +88,16 @@ The WPSS Open Data Tool requires a Perl distribution installed on the workstatio
 
 ### System Requirements
 
-- Microsoft Windows XP or Windows 7,
-- Java runtime environment 1.6.0 (other versions may not work),
-- Python version 2.7.3 or 2.7.6,
-- Strawberry Perl 5.18.1 or ActiveState Perl 5.14 (does not support 5.16),
+- Microsoft Windows XP, 7, 1-,
+- Java runtime environment 1.8.0 (other versions may not work),
+- Python version 2.7.6,
+- Strawberry Perl (32 bit) 5.18.1 or newer (does not work with Perl 5.25 or later),
 - Only one installation of Perl on the system. Multiple installations may cause problems.
 
 If you do not have the Perl or Python, you will need to install them manually. You can find installations at:
 
 - Python 2.7.6 available from [http://python.org/ftp/python/2.7.6/python-2.7.6.msi](http://python.org/ftp/python/2.7.6/python-2.7.6.msi)
-- Strawberry Perl 5.18 (32 bit) available from [http://strawberry-perl.googlecode.com/files/strawberry-perl-5.18.1.1-32bit.msi](http://strawberry-perl.googlecode.com/files/strawberry-perl-5.18.1.1-32bit.msi)
-- ActiveState Perl 5.14 [http://www.activestate.com/activeperl/downloads](http://www.activestate.com/activeperl/downloads)
+- Strawberry Perl (32 bit) available from [http://strawberryperl.com/releases.html](http://strawberryperl.com/releases.html)
 
 For the Perl and Python installs, accept the default settings during the installation process.
 
@@ -106,7 +105,7 @@ For the Perl and Python installs, accept the default settings during the install
  
 ### Remove Existing .pl File Associations
 
-Before installing the WPSS Open Data Tool, remove any existing .pl file type associations. The installation of Strawberry Perl or ActivePerl will create a new association to ensure the proper execution of Perl applications.
+Before installing the WPSS Open Data Tool, remove any existing .pl file type associations. The installation of Strawberry Perl will create a new association to ensure the proper execution of Perl applications.
 
 **To remove the .pl file association:**
 
@@ -143,7 +142,7 @@ Go to **Start > Programs > WPSS_Tool > Uninstall**.
 
 1. Go to **Start > Settings > Control Panel**.
 2. Click **Add or Remove Programs**.
-3. Locate the Strawberry or ActivePerl installation and click **Remove**.
+3. Locate the Strawberry installation and click **Remove**.
 
 ### Uninstalling Python
 
