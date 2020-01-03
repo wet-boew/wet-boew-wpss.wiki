@@ -2,10 +2,10 @@ The WPSS Validation Tool requires a Perl distribution installed on the workstati
 
 ## System Requirements
 To use the WPSS Validation Tool, you need:
-* Windows XP or Windows 7,
+* Windows XP, 7, 10,
 * Java runtime environment 1.6.0 (other versions may not work),
-* Python version 2.7.3 or 2.7.6,
-* Strawberry Perl 5.18.1 (32 bit),
+* Python version 2.7.6,
+* Strawberry Perl 5.18.1 (32 bit) or newer.  Does not work with versions newer than 5.24 nor with 64 bit version,
 * Only one installation of Perl on the system. Multiple installations may cause problems.
 
 If you do not have the Perl or Python, you will need to install them manually. You can find installations at:
