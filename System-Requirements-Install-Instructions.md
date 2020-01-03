@@ -1,4 +1,4 @@
-The WPSS Validation Tool requires a Perl distribution installed on the workstation, and .pl files are associated with the Perl interpreter. The WPSS Validation Tool has been tested with Strawberry Perl 5.18.1 and ActivePerl version 5.14. Other versions of Strawberry Perl or ActivePerl and other Perl installations may not work as expected or may be missing required modules.
+The WPSS Validation Tool requires a Perl distribution installed on the workstation, and .pl files are associated with the Perl interpreter. The WPSS Validation Tool has been tested with Strawberry Perl 5.18.1 and 5.24 . Other versions of Strawberry Perl and other Perl installations may not work as expected or may be missing required modules.
 
 ## System Requirements
 To use the WPSS Validation Tool, you need:
@@ -11,7 +11,7 @@ To use the WPSS Validation Tool, you need:
 If you do not have the Perl or Python, you will need to install them manually. You can find installations at:
 
 * Python 2.7.6 available from [http://python.org/ftp/python/2.7.6/python-2.7.6.msi](http://python.org/ftp/python/2.7.6/python-2.7.6.msi)
-* Strawberry Perl 5.18.1 (32 bit) available from [http://strawberry-perl.googlecode.com/files/strawberry-perl-5.18.1.1-32bit.msi](http://strawberry-perl.googlecode.com/files/strawberry-perl-5.18.1.1-32bit.msi)
+* Strawberry Perl (32 bit) available from [http://strawberryperl.com/releases.html](http://strawberryperl.com/releases.html)
 
 For the Perl and Python installs, accept the default settings during the installation process.
  
